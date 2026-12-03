@@ -26,7 +26,8 @@ export const protectedContacts = {
  * seq — порядок сборки (код страны, оператор, две группы абонента).
  */
 export const phoneParts = {
-  bits: ['ODg4', 'NTgz', 'MDIwMg==', 'OTk='],
+  // рабочий номер (правило 2026-12-03: личный номер не публикуется никогда)
+  bits: ['MzA2', 'NTgz', 'MDc0MA==', 'MTk='],
   seq: [1, 3, 0, 2],
 } as const;
 
