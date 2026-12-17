@@ -41,7 +41,7 @@ export const hr: PageCopy = {
       },
       investment: {
         intro:
-          'Za investitore, vlasnike i developere. Lokaciju ili područje čitamo očima urbanista — prostorni uvjeti, pristup, okruženje — i pretvaramo to u brojke na temelju kojih možete odlučiti. Kroz mrežu partnera pomažemo pri kupnji i prodaji većih nekretnina i teritorija.',
+          'Lokaciju ili područje čitamo očima urbanista — prostorni uvjeti, pristup, okruženje — i pretvaramo to u brojke na temelju kojih možete odlučiti. Kroz mrežu partnera pomažemo pri kupnji i prodaji većih nekretnina i teritorija.',
         formats: [
           'Analiza lokacija i objekata: prostorni planovi, lokacijska informacija, dostupnost',
           'Planiranje lokacija i objekata: industrijske, turističke i lučke zone; unutarnji raspored',

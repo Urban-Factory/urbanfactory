@@ -75,7 +75,7 @@ export const en: PageCopy = {
       },
       investment: {
         intro:
-          'For investors, owners and developers. We read a site or a territory the way a city planner does — planning conditions, access, surroundings — and turn it into numbers you can decide on. Through our network of partners we help with acquisitions and sales of larger assets.',
+          'We read a site or a territory the way a city planner does — planning conditions, access, surroundings — and turn it into numbers you can decide on. Through our network of partners we help with acquisitions and sales of larger assets.',
         formats: [
           'Site and asset analysis: spatial plans, location information (lokacijska informacija), accessibility',
           'Planning of sites and assets: industrial, tourism and port areas; internal layout',
