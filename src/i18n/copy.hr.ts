@@ -4,23 +4,20 @@ import type { PageCopy } from './copy';
 export const hr: PageCopy = {
   services: {
     title: 'Usluge',
-    lead: 'Tri područja rada povezana u jedan proces: istraživanje i uključivanje stanovnika i dionika, strategija i koncept, projektiranje i podrška provedbi.',
+    lead: 'Najprije razumijemo prostor, a zatim predlažemo rješenje: strategiju za grad, izračun za investitora ili prostor za ljude.',
+    analysis: {
+      eyebrow: 'Za sva područja rada',
+      title: 'Najprije razumjeti prostor',
+      intro: 'Prije svake strategije ili investicije odgovaramo na tri pitanja:',
+      questions: ['Što je ovdje dopušteno', 'Kako ovamo dolaze ljudi i roba', 'Što će okruživati ovo mjesto za deset godina'],
+      result: 'Dobivate kratko izvješće s kartama.',
+      cta: 'Zatražite analizu prostora',
+      subject: 'Analiza prostora',
+      mapAlt: 'Shematski prikaz lokacije s brojevima: prostorni uvjeti, pristup tramvajem i cestom te planirana izgradnja u okruženju',
+      mapCaption: 'Shematski primjer, nije stvarna lokacija',
+    },
     blocks: {
-      engagement: {
-        intro:
-          'Promjena u gradu počinje razgovorom. Urban Factory osmišljava i vodi događanja i participativne procese koji za isti stol okupljaju stanovnike, stručnjake, poduzetnike i gradske timove te njihove ideje pretvara u projektni zadatak.',
-        formats: [
-          'Gradski festivali i događanja u javnom prostoru',
-          'Forumi, konferencije i stručni skupovi',
-          'Participativne radionice i uključivanje zajednice',
-          'Međunarodna razmjena iskustava i studijska putovanja',
-          'Ciklusi rasprava i video intervjui',
-          'Odnosi s javnom upravom: općine i gradovi, regionalna i državna tijela',
-          'Partnerstva s poduzetnicima, sveučilištima i udrugama',
-          'Priprema i vođenje projekata EU',
-        ],
-      },
-      strategy: {
+      planning: {
         intro:
           'Urban Factory izrađuje strategije koje si grad može priuštiti: od razvojnih strategija za male gradove do tramvajskih, željezničkih i biciklističkih mreža za metropolitansku regiju i stambenog programa za raseljene obitelji. Rad se temelji na stvarnim proračunima, stvarnim operaterima i stvarnim rokovima. Zato se projekti od samog početka pripremaju tako da budu izvedivi. Prometne analize izrađuju se otvorenim softverom uz pomoć umjetne inteligencije, pa naručitelj dobiva model koji može sam provjeriti i ponovno pokrenuti, bez kupnje licencija.',
         formats: [
@@ -39,12 +36,31 @@ export const hr: PageCopy = {
           'Analize dostupnosti: javni prijevoz, pješačenje i biciklizam (grad 15 minuta)',
           'Analitičke podloge za prostorne planove: postojeće stanje, scenariji, pokazatelji',
           'Studije izvodljivosti i analiza troškova i koristi (CBA)',
+          'Priprema i vođenje projekata EU',
         ],
       },
-      design: {
+      investment: {
         intro:
-          'Javni prostori projektiraju se zajedno s ljudima koji će ih koristiti. Ulice, šetališta, parkovi i riječne obale — od prve radionice sa stanovnicima do koncepta, projektne dokumentacije i projektnog zadatka za natječaj.',
+          'Za investitore, vlasnike i developere. Lokaciju ili područje čitamo očima urbanista — prostorni uvjeti, pristup, okruženje — i pretvaramo to u brojke na temelju kojih možete odlučiti. Kroz mrežu partnera pomažemo pri kupnji i prodaji većih nekretnina i teritorija.',
         formats: [
+          'Analiza lokacija i objekata: prostorni planovi, lokacijska informacija, dostupnost',
+          'Planiranje lokacija i objekata: industrijske, turističke i lučke zone; unutarnji raspored',
+          'Izračuni i podrška investicijama',
+          'Podrška stranim investitorima: kako funkcioniraju procesi u Hrvatskoj',
+          'Mreža partnera za veće nekretnine: agencije, brokeri, odvjetnici, graditelji',
+        ],
+      },
+      engagement: {
+        intro:
+          'Promjena u gradu počinje razgovorom. Vodimo događanja i participativne procese te projektiramo ulice, parkove i obale zajedno s ljudima koji će ih koristiti — od prve radionice do koncepta i projektnog zadatka za natječaj.',
+        formats: [
+          'Gradski festivali i događanja u javnom prostoru',
+          'Forumi, konferencije i stručni skupovi',
+          'Participativne radionice i uključivanje zajednice',
+          'Međunarodna razmjena iskustava i studijska putovanja',
+          'Ciklusi rasprava i video intervjui',
+          'Odnosi s javnom upravom: općine i gradovi, regionalna i državna tijela',
+          'Partnerstva s poduzetnicima, sveučilištima i udrugama',
           'Koncepti ulica, trgova i šetališta',
           'Parkovi, rijeke i obale',
           'Koncepti prometnog dizajna: redizajn tramvaja, most za bicikliste i pješake',
@@ -55,9 +71,16 @@ export const hr: PageCopy = {
         ],
       },
     },
+    assetTypesTitle: 'Vrste objekata',
+    assetTypes: ['Marine i privatne luke', 'Hoteli i turistički objekti', 'Proizvodne i skladišne zone', 'Zemljište za razvoj', 'Ostali poslovni objekti'],
+    feature: {
+      title: 'Urbana oprema',
+      text: 'Ulicu opremamo kao interijer: klupe, hlad, zelenilo i stajališta po mjeri ljudi i mjesta.',
+      note: 'Izrađeno po mjeri — moguće naručiti zasebno.',
+    },
   },
   agency: {
-    lead: 'Urban Factory međunarodna je agencija za urbani razvoj, osnovana u Rostovu na Donu 2013., a od 2020. sa sjedištem u Zagrebu.',
+    lead: 'Urban Factory međunarodna je konzultantska agencija za prostorno planiranje i investicije, osnovana u Rostovu na Donu 2013., a od 2020. sa sjedištem u Zagrebu.',
     history: [
       {
         year: '2013',

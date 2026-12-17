@@ -2,7 +2,7 @@
 title: "Socio-economic development strategy of the town of Zverevo to 2030"
 slug: zverevo-strategy-2030
 lang: en
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2018"
 city: Zverevo
 country: Russia

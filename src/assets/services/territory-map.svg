@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" font-family="Inter Variable, Inter, sans-serif">
+  <rect width="800" height="520" fill="#ECEBDD"/>
+  <!-- blocks -->
+  <g fill="#DCDACB">
+    <rect x="30" y="30" width="150" height="110"/><rect x="200" y="30" width="120" height="110"/>
+    <rect x="30" y="160" width="150" height="120"/><rect x="30" y="300" width="150" height="190"/>
+    <rect x="560" y="30" width="210" height="100"/><rect x="560" y="150" width="210" height="110"/>
+    <rect x="200" y="380" width="160" height="110"/>
+  </g>
+  <!-- planned in 10 years (hatched wheat) -->
+  <defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#EFE3C4"/><line x1="0" y1="0" x2="0" y2="10" stroke="#D9B979" stroke-width="4"/></pattern></defs>
+  <rect x="560" y="280" width="210" height="210" fill="url(#h)" stroke="#D9B979" stroke-width="2"/>
+  <rect x="380" y="380" width="160" height="110" fill="url(#h)" stroke="#D9B979" stroke-width="2"/>
+  <!-- park -->
+  <rect x="340" y="30" width="200" height="110" fill="#C9D3AE"/>
+  <!-- water -->
+  <path d="M0 515 C 200 495, 400 520, 800 498 L800 520 L0 520Z" fill="#B9C3D9"/>
+  <!-- roads -->
+  <g stroke="#1D1D1B" fill="none">
+    <path d="M0 150 H800" stroke-width="8"/>
+    <path d="M190 0 V520" stroke-width="5"/>
+    <path d="M550 0 V500" stroke-width="5"/>
+    <path d="M190 370 H800" stroke-width="3"/>
+  </g>
+  <!-- rail / tram -->
+  <path d="M0 290 C 250 290, 420 270, 800 270" stroke="#6C719F" stroke-width="5" fill="none"/>
+  <path d="M0 290 C 250 290, 420 270, 800 270" stroke="#F3F3E7" stroke-width="2" stroke-dasharray="10 10" fill="none"/>
+  <circle cx="470" cy="277" r="9" fill="#F3F3E7" stroke="#6C719F" stroke-width="4"/>
+  <!-- isochrones -->
+  <circle cx="370" cy="265" r="120" fill="none" stroke="#6C719F" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="370" cy="265" r="200" fill="none" stroke="#6C719F" stroke-width="1.5" stroke-dasharray="3 7" opacity=".7"/>
+  <!-- the site -->
+  <rect x="215" y="175" width="315" height="180" fill="#CD7166" fill-opacity=".22" stroke="#CD7166" stroke-width="5"/>
+  <!-- numbered markers -->
+  <g font-weight="700" font-size="22" text-anchor="middle" fill="#F3F3E7">
+    <circle cx="372" cy="265" r="20" fill="#1D1D1B"/><text x="372" y="273">1</text>
+    <circle cx="470" cy="226" r="20" fill="#1D1D1B"/><text x="470" y="234">2</text>
+    <circle cx="665" cy="385" r="20" fill="#1D1D1B"/><text x="665" y="393">3</text>
+  </g></svg>

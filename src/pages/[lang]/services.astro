@@ -1,11 +1,15 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import CtaBand from '../../components/CtaBand.astro';
+import Protected from '../../components/Protected.astro';
+import NoJsContact from '../../components/NoJsContact.astro';
 import { published, useTranslations, type Lang } from '../../i18n/ui';
 import { getCopy } from '../../i18n/copy';
 import { categories, formatYears, getProjects } from '../../lib/projects';
 import { localePath } from '../../lib/site';
+import territoryMap from '../../assets/services/territory-map.svg';
 
 export function getStaticPaths() {
   return published.map((lang) => ({ params: { lang } }));
@@ -14,17 +18,21 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 const c = getCopy(lang).services;
+const a = c.analysis;
 const projects = await getProjects(lang);
 const style = {
-  engagement: { bar: 'bg-red', text: 'text-red-text', n: '01' },
-  strategy: { bar: 'bg-blue', text: 'text-blue-text', n: '02' },
-  design: { bar: 'bg-wheat', text: 'text-wheat-text', n: '03' },
+  planning: { bar: 'bg-red', text: 'text-red-text', n: '01' },
+  investment: { bar: 'bg-blue', text: 'text-blue-text', n: '02' },
+  engagement: { bar: 'bg-wheat', text: 'text-wheat-text', n: '03' },
 } as const;
 ---
 
 <Base lang={lang} title={`${c.title} — Urban Factory`} description={t('services.meta.description')}>
   <PageHeader title={c.title} lead={c.lead}>
     <ul class="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+      <li>
+        <a href="#analysis" class="link-arrow text-sm">{a.subject}</a>
+      </li>
       {
         categories.map((cat) => (
           <li>
@@ -38,6 +46,46 @@ const style = {
     </ul>
   </PageHeader>
 
+  <!-- Анализ территории: общий первый шаг для всех трёх направлений -->
+  <section id="analysis" class="scroll-mt-24 bg-ink text-paper" aria-labelledby="analysis-title">
+    <div class="flex h-1.5" aria-hidden="true">
+      <span class="flex-1 bg-red" />
+      <span class="flex-1 bg-blue" />
+      <span class="flex-1 bg-wheat" />
+    </div>
+    <div class="wrap grid gap-12 py-section lg:grid-cols-12 lg:items-center">
+      <div class="reveal lg:col-span-6">
+        <p class="eyebrow text-paper/70">{a.eyebrow}</p>
+        <h2 id="analysis-title" class="mt-4 text-h2">{a.title}</h2>
+        <p class="mt-6 text-lead text-paper/85">{a.intro}</p>
+        <ol class="mt-8 space-y-5">
+          {
+            a.questions.map((q, i) => (
+              <li class="flex items-baseline gap-5">
+                <span class="w-8 shrink-0 font-display text-4xl leading-none font-bold" aria-hidden="true">{i + 1}</span>
+                <span class="text-lg">{q}</span>
+              </li>
+            ))
+          }
+        </ol>
+        <p class="mt-8 font-semibold">{a.result}</p>
+        <div class="mt-8 flex flex-col items-start gap-4">
+          <Protected
+            kind="email"
+            text={a.cta}
+            subject={a.subject}
+            class="inline-flex min-h-14 items-center bg-paper px-8 font-display text-lg font-bold tracking-[0.08em] text-ink uppercase transition-colors hover:bg-red hover:text-ink"
+          />
+          <NoJsContact class="font-display text-lg font-bold underline underline-offset-4" />
+        </div>
+      </div>
+      <figure class="reveal lg:col-span-6">
+        <Image src={territoryMap} alt={a.mapAlt} class="h-auto w-full" />
+        <figcaption class="mt-3 text-sm text-paper/70">{a.mapCaption}</figcaption>
+      </figure>
+    </div>
+  </section>
+
   {
     categories.map((cat, i) => {
       const block = c.blocks[cat];
@@ -49,9 +97,20 @@ const style = {
               <span class:list={['block h-1.5 w-24', style[cat].bar]} aria-hidden="true" />
               <span class:list={['mt-6 block font-display text-lg font-bold', style[cat].text]}>{style[cat].n}</span>
               <h2 id={`${cat}-title`} class="mt-2 text-h2">{t(`cat.${cat}`)}</h2>
+              <p class="mt-4 font-semibold">{t(`cat.${cat}.for`)}</p>
               <p class="mt-6 text-lead text-ink/85">{block.intro}</p>
+              {cat === 'investment' && (
+                <div class="mt-8">
+                  <h3 class="eyebrow text-muted">{c.assetTypesTitle}</h3>
+                  <ul class="mt-4 flex flex-wrap gap-2">
+                    {c.assetTypes.map((type) => (
+                      <li class="border border-blue-text px-3 py-1 text-sm">{type}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
-            <div class="reveal grid gap-12 sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
+            <div class:list={['reveal grid gap-12 lg:col-span-6 lg:col-start-7', related.length > 0 && 'sm:grid-cols-2']}>
               <div>
                 <h3 class="eyebrow text-muted">{t('services.formats')}</h3>
                 <ul class="mt-5 space-y-3">
@@ -62,20 +121,35 @@ const style = {
                     </li>
                   ))}
                 </ul>
+                {cat === 'planning' && (
+                  <a href={localePath(lang, '/projects/#public-sector')} class="link-arrow mt-8 text-sm">
+                    {t('home.public.link')}
+                  </a>
+                )}
+                {cat === 'engagement' && (
+                  <div class="relative mt-8 bg-white py-6 pr-6 pl-8">
+                    <span class="absolute inset-y-0 left-0 w-1.5 bg-wheat" aria-hidden="true" />
+                    <h3 class="font-display text-2xl leading-tight">{c.feature.title}</h3>
+                    <p class="mt-3 text-ink/85">{c.feature.text}</p>
+                    <p class="mt-3 text-sm text-muted">{c.feature.note}</p>
+                  </div>
+                )}
               </div>
-              <div>
-                <h3 class="eyebrow text-muted">{t('services.projects')}</h3>
-                <ul class="mt-5 divide-y divide-line border-y border-line">
-                  {related.map((p) => (
-                    <li>
-                      <a href={localePath(lang, `/projects/${p.data.slug}/`)} class="group flex items-baseline justify-between gap-4 py-3">
-                        <span class="font-display font-semibold uppercase group-hover:text-red-text">{p.data.title}</span>
-                        <span class="shrink-0 text-sm text-muted">{formatYears(p.data.year, t('project.present'))}</span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {related.length > 0 && (
+                <div>
+                  <h3 class="eyebrow text-muted">{t('services.projects')}</h3>
+                  <ul class="mt-5 divide-y divide-line border-y border-line">
+                    {related.map((p) => (
+                      <li>
+                        <a href={localePath(lang, `/projects/${p.data.slug}/`)} class="group flex items-baseline justify-between gap-4 py-3">
+                          <span class="font-display font-semibold uppercase group-hover:text-red-text">{p.data.title}</span>
+                          <span class="shrink-0 text-sm text-muted">{formatYears(p.data.year, t('project.present'))}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           </div>
         </section>

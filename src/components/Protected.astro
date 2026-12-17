@@ -3,18 +3,20 @@
  * Ссылка на email, которую собирает JS на клиенте.
  * В HTML адреса нет. Без JS элемент скрыт — рядом нужен <NoJsContact />.
  * Телефон — отдельно, только по кнопке: <RevealPhone />.
- *   kind  — email
- *   text  — видимая подпись; если не задана, показывается сам адрес
+ *   kind    — email
+ *   text    — видимая подпись; если не задана, показывается сам адрес
+ *   subject — тема письма (необязательно): mailto:…?subject=…
  */
 interface Props {
   kind: 'email';
   text?: string;
+  subject?: string;
   class?: string;
 }
-const { kind, text, class: cls } = Astro.props;
+const { kind, text, subject, class: cls } = Astro.props;
 ---
 
-<a hidden data-protected={kind} data-show-value={text ? undefined : ''} class={cls}><slot />{text}</a>
+<a hidden data-protected={kind} data-show-value={text ? undefined : ''} data-subject={subject} class={cls}><slot />{text}</a>
 
 <script>
   import { protectedContacts as c } from '../lib/site';
@@ -23,11 +25,12 @@ const { kind, text, class: cls } = Astro.props;
 
   document.querySelectorAll<HTMLAnchorElement>('a[data-protected]').forEach((a) => {
     const kind = a.dataset.protected;
+    const subject = a.dataset.subject;
     let href = '';
     let value = '';
     if (kind === 'email') {
       value = decode(c.email);
-      href = `mailto:${value}`;
+      href = subject ? `mailto:${value}?subject=${encodeURIComponent(subject)}` : `mailto:${value}`;
     }
     a.href = href;
     if (a.hasAttribute('data-show-value')) a.append(value);

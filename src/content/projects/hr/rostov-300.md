@@ -2,7 +2,7 @@
 title: "Rostov 300"
 slug: rostov-300
 lang: hr
-category: [engagement, strategy]
+category: [engagement, planning]
 year: "2020"
 city: Rostov na Donu
 country: Rusija

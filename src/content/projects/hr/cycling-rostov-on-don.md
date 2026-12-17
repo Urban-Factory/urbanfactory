@@ -2,7 +2,7 @@
 title: "Biciklizacija Rostova na Donu"
 slug: cycling-rostov-on-don
 lang: hr
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2014–2023"
 city: Rostov na Donu
 country: Rusija

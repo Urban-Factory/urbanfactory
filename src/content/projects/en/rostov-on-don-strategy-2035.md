@@ -2,7 +2,7 @@
 title: "Transport section of the Socio-economic Development Strategy of Rostov-on-Don to 2035"
 slug: rostov-on-don-strategy-2035
 lang: en
-category: [strategy]
+category: [planning]
 year: "2018"
 city: Rostov-on-Don
 country: Russia

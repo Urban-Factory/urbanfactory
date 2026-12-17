@@ -2,7 +2,7 @@
 title: "Ростовский трамвай: от концепции сети до общегородской программы"
 slug: rostov-tram
 lang: ru
-category: [strategy, design]
+category: [planning, engagement]
 year: "2013–2023"
 city: Ростов-на-Дону
 country: Россия

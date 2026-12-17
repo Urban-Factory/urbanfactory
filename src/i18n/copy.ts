@@ -12,7 +12,11 @@ export interface PageCopy {
   services: {
     title: string;
     lead: string;
-    blocks: Record<'engagement' | 'strategy' | 'design', { intro: string; formats: string[] }>;
+    analysis: { eyebrow: string; title: string; intro: string; questions: [string, string, string]; result: string; cta: string; subject: string; mapAlt: string; mapCaption: string };
+    blocks: Record<'planning' | 'investment' | 'engagement', { intro: string; formats: string[] }>;
+    assetTypesTitle: string;
+    assetTypes: string[];
+    feature: { title: string; text: string; note: string };
   };
   // Главная = страница агентства: lead — вводный абзац блока «Подход»
   agency: {
@@ -34,23 +38,20 @@ export interface PageCopy {
 export const en: PageCopy = {
   services: {
     title: 'Services',
-    lead: 'Three lines of work connected in one process: research and engagement of residents and stakeholders, strategy and concept, design and implementation support.',
+    lead: 'First we understand the place, then we propose a solution: a strategy for a city, an investment calculation for an owner, or a space for people.',
+    analysis: {
+      eyebrow: 'For every direction',
+      title: 'First, understand the place',
+      intro: 'Before any strategy or investment we answer three questions:',
+      questions: ['What is allowed here', 'How people and goods get here', 'What will surround this place in ten years'],
+      result: 'You receive a short report with maps.',
+      cta: 'Request a site analysis',
+      subject: 'Site analysis',
+      mapAlt: 'Schematic map of a site with numbered points: planning conditions, access by tram and road, and development planned around it',
+      mapCaption: 'Schematic example, not a real site',
+    },
     blocks: {
-      engagement: {
-        intro:
-          'Change in a city starts with conversation. Urban Factory designs and runs events and participatory processes that bring residents, experts, business and city teams to the same table, and turns their ideas into a project brief.',
-        formats: [
-          'City festivals and public-space events',
-          'Forums, conferences and expert sessions',
-          'Participatory workshops and community engagement',
-          'International exchange of experience and study visits',
-          'Discussion series and video interviews',
-          'Government relations: municipalities, regional and national authorities',
-          'Partnerships with business, universities and NGOs',
-          'Preparation and management of EU projects',
-        ],
-      },
-      strategy: {
+      planning: {
         intro:
           'Urban Factory prepares strategies that a city can afford: from development strategies for small towns to tram, rail and cycling networks for a metropolitan region and a housing programme for displaced families. The work is built around real budgets, real operators and real timelines. That is why projects are prepared from the start to be implementable. Traffic analyses are built with open-source software and AI, so the client receives a model it can check and rerun on its own, without buying licences.',
         formats: [
@@ -69,12 +70,31 @@ export const en: PageCopy = {
           'Accessibility analysis: public transport, walking and cycling (15-minute city)',
           'Analytical groundwork for spatial plans: existing conditions, scenarios, indicators',
           'Feasibility studies and cost-benefit analysis (CBA)',
+          'Preparation and management of EU projects',
         ],
       },
-      design: {
+      investment: {
         intro:
-          'Public spaces are designed together with the people who will use them. Streets, boulevards, parks and riverbanks — from the first workshop with residents to a concept, a design package and a competition brief.',
+          'For investors, owners and developers. We read a site or a territory the way a city planner does — planning conditions, access, surroundings — and turn it into numbers you can decide on. Through our network of partners we help with acquisitions and sales of larger assets.',
         formats: [
+          'Site and asset analysis: spatial plans, location information (lokacijska informacija), accessibility',
+          'Planning of sites and assets: industrial, tourism and port areas; internal layout',
+          'Calculations and investment support',
+          'Support for foreign investors: how processes work in Croatia',
+          'A network of partners for larger assets: agencies, brokers, lawyers, builders',
+        ],
+      },
+      engagement: {
+        intro:
+          'Change in a city starts with conversation. We run events and participatory processes and design streets, parks and waterfronts together with the people who will use them — from the first workshop to a concept and a competition brief.',
+        formats: [
+          'City festivals and public-space events',
+          'Forums, conferences and expert sessions',
+          'Participatory workshops and community engagement',
+          'International exchange of experience and study visits',
+          'Discussion series and video interviews',
+          'Government relations: municipalities, regional and national authorities',
+          'Partnerships with business, universities and NGOs',
           'Concepts for streets, squares and boulevards',
           'Parks, rivers and waterfronts',
           'Transport design concepts: tram redesign, a cycle and pedestrian bridge',
@@ -85,9 +105,16 @@ export const en: PageCopy = {
         ],
       },
     },
+    assetTypesTitle: 'Types of assets',
+    assetTypes: ['Marinas and private ports', 'Hotels and tourism', 'Production and logistics sites', 'Development land', 'Other commercial assets'],
+    feature: {
+      title: 'Urban furniture',
+      text: 'We furnish the street like an interior: seating, shade, greenery and stops shaped around people and place.',
+      note: 'Custom-made — available to order separately.',
+    },
   },
   agency: {
-    lead: 'Urban Factory is an international urban development agency, founded in Rostov-on-Don in 2013 and based in Zagreb, Croatia, since 2020.',
+    lead: 'Urban Factory is an international consultancy for spatial planning and investment, founded in Rostov-on-Don in 2013 and based in Zagreb, Croatia, since 2020.',
     history: [
       {
         year: '2013',

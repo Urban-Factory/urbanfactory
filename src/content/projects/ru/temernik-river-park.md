@@ -2,7 +2,7 @@
 title: "Парк на реке Темерник"
 slug: temernik-river-park
 lang: ru
-category: [design, strategy, engagement]
+category: [engagement, planning]
 year: "2017–2019"
 city: Ростов-на-Дону
 country: Россия

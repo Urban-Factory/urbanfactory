@@ -18,7 +18,7 @@ const en = {
   'site.name': 'Urban Factory',
   'site.byline': 'Urban Factory by MAVEK design',
   'site.description':
-    'Urban Factory is an international urban development agency based in Zagreb, Croatia: community engagement and events, strategic planning and mobility, urban design and architecture.',
+    'Urban Factory is a consultancy for spatial planning and investment, based in Zagreb, Croatia: planning and mobility, development and investment, engagement and design.',
   'a11y.skip': 'Skip to content',
   'a11y.menu': 'Menu',
   'a11y.close': 'Close menu',
@@ -37,31 +37,34 @@ const en = {
   'nav.media': 'Media',
   'nav.contact': 'Contact',
 
-  'cat.engagement': 'Engagement & Events',
-  'cat.strategy': 'Strategic Planning & Mobility',
-  'cat.design': 'Urban Design & Architecture',
-  'cat.engagement.short': 'Engagement',
-  'cat.strategy.short': 'Strategy & Mobility',
-  'cat.design.short': 'Design',
+  'cat.planning': 'Planning & Mobility',
+  'cat.investment': 'Development & Investment',
+  'cat.engagement': 'Engagement & Design',
+  'cat.planning.short': 'Planning & Mobility',
+  'cat.investment.short': 'Investment',
+  'cat.engagement.short': 'Engagement & Design',
+  'cat.planning.for': 'For cities, municipalities and regions',
+  'cat.investment.for': 'For investors, owners and developers',
+  'cat.engagement.for': 'For cities, communities and organisers',
 
-  'home.meta.title': 'Urban Factory — urban development agency',
+  'home.meta.title': 'Urban Factory — consultancy for spatial planning and investment',
   'home.meta.description':
-    'Urban Factory — urban development and transport planning agency, founded in Rostov-on-Don in 2013, based in Zagreb since 2020. Sustainable urban mobility plans (SUMP), transport studies, parking studies, traffic modelling and microsimulation, cost-benefit analysis, public participation, EU projects.',
-  'home.hero.eyebrow': 'Urban development agency · Zagreb',
+    'Urban Factory — consultancy for spatial planning, transport and investment, founded in Rostov-on-Don in 2013, based in Zagreb since 2020. Site and territory analysis, investment support, sustainable urban mobility plans (SUMP), transport and parking studies, traffic modelling and microsimulation, cost-benefit analysis, public participation, EU projects.',
+  'home.hero.eyebrow': 'Spatial planning, mobility & investment · Zagreb',
   'home.hero.title': 'The city is the people',
   'home.hero.lead':
-    'Urban Factory helps cities change together with the people who live in them — from research and strategy to public spaces, transport and built results.',
+    'Urban Factory helps cities change together with the people who live in them — from research and strategy to public spaces, transport, site planning and investment.',
   'home.hero.imageAlt': 'Urban Festival Rostov: people at tables and pallet furniture under yellow flags in a courtyard amphitheatre',
   'home.hero.cta': 'See projects',
 
   'home.directions.eyebrow': 'Directions',
   'home.directions.title': 'Three directions, one process',
-  'home.dir.engagement.text':
-    'Festivals, forums and participatory processes that bring residents, experts, business and city teams to one table.',
-  'home.dir.strategy.text':
+  'home.dir.planning.text':
     'City and territorial strategies, public transport and cycling networks, housing programmes — built to fit real budgets and real operators.',
-  'home.dir.design.text':
-    'Streets, parks and public spaces designed together with the people who will use them — from concept to competition brief.',
+  'home.dir.investment.text':
+    'We read a site or a territory the way a city planner does — plans, access, surroundings — and turn it into numbers you can decide on.',
+  'home.dir.engagement.text':
+    'Festivals, forums and participatory processes; streets, parks and public spaces designed together with the people who will use them.',
   'home.dir.more': 'More about this direction',
 
   'home.public.eyebrow': 'Public sector',
@@ -146,7 +149,7 @@ const en = {
   'project.prev': 'Previous project',
 
   'services.meta.description':
-    'Engagement & Events, Strategic Planning & Mobility, Urban Design & Architecture — what Urban Factory does and how: SUMP, transport and parking studies, traffic modelling and microsimulation, CBA.',
+    'Site analysis, Planning & Mobility, Development & Investment, Engagement & Design — what Urban Factory does: SUMP, transport studies, traffic modelling, site and investment analysis, public spaces and urban furniture.',
   'services.formats': 'Formats',
   'services.projects': 'Projects',
   'services.note':
@@ -193,7 +196,7 @@ const en = {
   'media.lang.hr': 'HR',
   'media.lang.pt': 'PT',
 
-  'contact.meta.description': 'Contact Urban Factory in Zagreb: email, WhatsApp, Telegram, Instagram.',
+  'contact.meta.description': 'Contact Urban Factory in Zagreb: email, Telegram, Instagram.',
   'contact.email': 'Email',
   'contact.phone': 'Phone',
   'contact.messengers': 'Messengers and social media',
@@ -210,7 +213,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'site.name': 'Urban Factory',
     'site.byline': 'Urban Factory by MAVEK design',
     'site.description':
-      'Urban Factory je međunarodna agencija za urbani razvoj sa sjedištem u Zagrebu: uključivanje zajednice i događanja, strateško planiranje i mobilnost, urbani dizajn i arhitektura.',
+      'Urban Factory je konzultantska agencija za prostorno planiranje i investicije sa sjedištem u Zagrebu: planiranje i mobilnost, razvoj i investicije, uključivanje i dizajn.',
     'a11y.skip': 'Preskoči na sadržaj',
     'a11y.menu': 'Izbornik',
     'a11y.close': 'Zatvori izbornik',
@@ -229,31 +232,34 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'nav.media': 'Mediji',
     'nav.contact': 'Kontakt',
 
-    'cat.engagement': 'Uključivanje i događanja',
-    'cat.strategy': 'Strateško planiranje i mobilnost',
-    'cat.design': 'Urbani dizajn i arhitektura',
-    'cat.engagement.short': 'Uključivanje',
-    'cat.strategy.short': 'Strategija i mobilnost',
-    'cat.design.short': 'Dizajn',
+    'cat.planning': 'Planiranje i mobilnost',
+    'cat.investment': 'Razvoj i investicije',
+    'cat.engagement': 'Uključivanje i dizajn',
+    'cat.planning.short': 'Planiranje i mobilnost',
+    'cat.investment.short': 'Investicije',
+    'cat.engagement.short': 'Uključivanje i dizajn',
+    'cat.planning.for': 'Za gradove, općine i županije',
+    'cat.investment.for': 'Za investitore, vlasnike i developere',
+    'cat.engagement.for': 'Za gradove, zajednice i organizatore',
 
-    'home.meta.title': 'Urban Factory — agencija za urbani razvoj',
+    'home.meta.title': 'Urban Factory — konzultantska agencija za prostorno planiranje i investicije',
     'home.meta.description':
-      'Urban Factory — agencija za urbani razvoj i prometno planiranje, osnovana u Rostovu na Donu 2013., sa sjedištem u Zagrebu od 2020. Planovi održive urbane mobilnosti (SUMP), prometne studije, studije parkiranja, prometno modeliranje i mikrosimulacija, analiza troškova i koristi, participacija javnosti, EU projekti.',
-    'home.hero.eyebrow': 'Agencija za urbani razvoj · Zagreb',
+      'Urban Factory — konzultantska agencija za prostorno planiranje, promet i investicije, osnovana u Rostovu na Donu 2013., sa sjedištem u Zagrebu od 2020. Analiza lokacija i područja, podrška investicijama, planovi održive urbane mobilnosti (SUMP), prometne studije, studije parkiranja, prometno modeliranje i mikrosimulacija, analiza troškova i koristi, participacija javnosti, EU projekti.',
+    'home.hero.eyebrow': 'Prostorno planiranje, promet i investicije · Zagreb',
     'home.hero.title': 'Grad su ljudi',
     'home.hero.lead':
-      'Urban Factory pomaže gradovima da se mijenjaju zajedno s ljudima koji u njima žive — od istraživanja i strategije do javnih prostora, prometa i izvedenih rezultata.',
+      'Urban Factory pomaže gradovima da se mijenjaju zajedno s ljudima koji u njima žive — od istraživanja i strategije do javnih prostora, prometa, planiranja lokacija i investicija.',
     'home.hero.imageAlt': 'Festival gradskog prostora Rostov: ljudi za stolovima i namještaj od paleta pod žutim zastavama u amfiteatru dvorišta',
     'home.hero.cta': 'Pogledajte projekte',
 
     'home.directions.eyebrow': 'Područja rada',
     'home.directions.title': 'Tri smjera, jedan proces',
-    'home.dir.engagement.text':
-      'Festivali, forumi i participativni procesi koji za isti stol okupljaju stanovnike, stručnjake, poduzetnike i gradske timove.',
-    'home.dir.strategy.text':
+    'home.dir.planning.text':
       'Strategije gradova i područja, mreže javnog prijevoza i biciklističke mreže, stambeni programi — prilagođeni stvarnim proračunima i stvarnim operaterima.',
-    'home.dir.design.text':
-      'Ulice, parkovi i javni prostori projektirani zajedno s ljudima koji će ih koristiti — od koncepta do projektnog zadatka za natječaj.',
+    'home.dir.investment.text':
+      'Lokaciju ili područje čitamo očima urbanista — planovi, pristup, okruženje — i pretvaramo to u brojke za odluku.',
+    'home.dir.engagement.text':
+      'Festivali, forumi i participativni procesi; ulice, parkovi i javni prostori projektirani zajedno s ljudima koji će ih koristiti.',
     'home.dir.more': 'Više o ovom smjeru',
 
     'home.public.eyebrow': 'Javni sektor',
@@ -338,7 +344,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'project.prev': 'Prethodni projekt',
 
     'services.meta.description':
-      'Uključivanje i događanja, strateško planiranje i mobilnost, urbani dizajn i arhitektura — što Urban Factory radi i kako: SUMP, prometne studije, studije parkiranja, prometno modeliranje i mikrosimulacija, CBA.',
+      'Analiza prostora, planiranje i mobilnost, razvoj i investicije, uključivanje i dizajn — što Urban Factory radi: SUMP, prometne studije, prometno modeliranje, analiza lokacija i investicija, javni prostori i urbana oprema.',
     'services.formats': 'Formati',
     'services.projects': 'Projekti',
     'services.note':
@@ -385,7 +391,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'media.lang.hr': 'HR',
     'media.lang.pt': 'PT',
 
-    'contact.meta.description': 'Kontaktirajte Urban Factory u Zagrebu: e-pošta, WhatsApp, Telegram, Instagram.',
+    'contact.meta.description': 'Kontaktirajte Urban Factory u Zagrebu: e-pošta, Telegram, Instagram.',
     'contact.email': 'E-pošta',
     'contact.phone': 'Telefon',
     'contact.messengers': 'Aplikacije za poruke i društvene mreže',
@@ -397,7 +403,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'site.name': 'Urban Factory',
     'site.byline': 'Urban Factory by MAVEK design',
     'site.description':
-      'Urban Factory — международное агентство городского развития с офисом в Загребе (Хорватия): вовлечение сообществ и события, стратегическое планирование и мобильность, городской дизайн и архитектура.',
+      'Urban Factory — консалтинговое агентство по планированию территорий и инвестициям, Загреб (Хорватия): планирование и мобильность, развитие территорий и инвестиции, вовлечение и дизайн.',
     'a11y.skip': 'Перейти к содержанию',
     'a11y.menu': 'Меню',
     'a11y.close': 'Закрыть меню',
@@ -416,31 +422,34 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'nav.media': 'Медиа',
     'nav.contact': 'Контакты',
 
-    'cat.engagement': 'Вовлечение и события',
-    'cat.strategy': 'Стратегическое планирование и мобильность',
-    'cat.design': 'Городской дизайн и архитектура',
-    'cat.engagement.short': 'Вовлечение',
-    'cat.strategy.short': 'Стратегия и мобильность',
-    'cat.design.short': 'Дизайн',
+    'cat.planning': 'Планирование и мобильность',
+    'cat.investment': 'Развитие территорий и инвестиции',
+    'cat.engagement': 'Вовлечение и дизайн',
+    'cat.planning.short': 'Планирование и мобильность',
+    'cat.investment.short': 'Инвестиции',
+    'cat.engagement.short': 'Вовлечение и дизайн',
+    'cat.planning.for': 'Для городов, муниципалитетов и регионов',
+    'cat.investment.for': 'Для инвесторов, владельцев и девелоперов',
+    'cat.engagement.for': 'Для городов, сообществ и организаторов',
 
-    'home.meta.title': 'Urban Factory — агентство городского развития',
+    'home.meta.title': 'Urban Factory — консалтинговое агентство по планированию территорий и инвестициям',
     'home.meta.description':
-      'Urban Factory — агентство городского развития и транспортного планирования, основано в Ростове-на-Дону в 2013 году, с 2020 года — в Загребе. Планы устойчивой городской мобильности (SUMP), транспортные исследования, исследования парковки, транспортное моделирование и микросимуляция, анализ затрат и выгод, участие жителей, проекты ЕС.',
-    'home.hero.eyebrow': 'Агентство городского развития · Загреб',
+      'Urban Factory — консалтинговое агентство по планированию территорий, транспорту и инвестициям, основано в Ростове-на-Дону в 2013 году, с 2020 года — в Загребе. Анализ участков и территорий, поддержка инвестиций, планы устойчивой городской мобильности (SUMP), транспортные исследования, исследования парковки, транспортное моделирование и микросимуляция, анализ затрат и выгод, участие жителей, проекты ЕС.',
+    'home.hero.eyebrow': 'Планирование территорий, транспорт и инвестиции · Загреб',
     'home.hero.title': 'Город — это люди',
     'home.hero.lead':
-      'Urban Factory помогает городам меняться вместе с людьми, которые в них живут, — от исследований и стратегии до общественных пространств, транспорта и реализованных решений.',
+      'Urban Factory помогает городам меняться вместе с людьми, которые в них живут, — от исследований и стратегии до общественных пространств, транспорта, планировки территорий и инвестиций.',
     'home.hero.imageAlt': 'Фестиваль городской среды в Ростове-на-Дону: люди за столами и мебель из паллет под жёлтыми флагами в амфитеатре во дворе',
     'home.hero.cta': 'Смотреть проекты',
 
     'home.directions.eyebrow': 'Направления',
     'home.directions.title': 'Три направления, один процесс',
-    'home.dir.engagement.text':
-      'Фестивали, форумы и соучаствующие процессы, которые собирают за одним столом жителей, экспертов, бизнес и городские команды.',
-    'home.dir.strategy.text':
+    'home.dir.planning.text':
       'Стратегии городов и территорий, сети общественного транспорта и велодорожек, жилищные программы — с расчётом на реальные бюджеты и реальных операторов.',
-    'home.dir.design.text':
-      'Улицы, парки и общественные пространства, спроектированные вместе с теми, кто будет ими пользоваться, — от концепции до технического задания для конкурса.',
+    'home.dir.investment.text':
+      'Смотрим на участок или территорию глазами урбаниста — планы, доступ, окружение — и превращаем это в цифры для решения.',
+    'home.dir.engagement.text':
+      'Фестивали, форумы и соучаствующие процессы; улицы, парки и общественные пространства, спроектированные вместе с теми, кто будет ими пользоваться.',
     'home.dir.more': 'Подробнее о направлении',
 
     'home.public.eyebrow': 'Государственный и муниципальный сектор',
@@ -525,7 +534,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'project.prev': 'Предыдущий проект',
 
     'services.meta.description':
-      'Вовлечение и события, стратегическое планирование и мобильность, городской дизайн и архитектура — что и как делает Urban Factory: SUMP, транспортные исследования, исследования парковки, транспортное моделирование и микросимуляция, CBA.',
+      'Анализ территории, планирование и мобильность, развитие территорий и инвестиции, вовлечение и дизайн — что делает Urban Factory: SUMP, транспортные исследования, моделирование, анализ участков и инвестиций, общественные пространства и городская мебель.',
     'services.formats': 'Форматы',
     'services.projects': 'Проекты',
     'services.note':
@@ -572,7 +581,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'media.lang.hr': 'HR',
     'media.lang.pt': 'PT',
 
-    'contact.meta.description': 'Контакты Urban Factory в Загребе: электронная почта, WhatsApp, Telegram, Instagram.',
+    'contact.meta.description': 'Контакты Urban Factory в Загребе: электронная почта, Telegram, Instagram.',
     'contact.email': 'Эл. почта',
     'contact.phone': 'Телефон',
     'contact.messengers': 'Мессенджеры и соцсети',

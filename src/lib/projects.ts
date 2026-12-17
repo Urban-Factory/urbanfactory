@@ -3,7 +3,7 @@ import type { Lang } from '../i18n/ui';
 
 export type Project = CollectionEntry<'projects'>;
 export type Category = Project['data']['category'][number];
-export const categories: Category[] = ['engagement', 'strategy', 'design'];
+export const categories: Category[] = ['planning', 'investment', 'engagement'];
 
 /**
  * Годы проекта из поля year: "2018" → [2018, 2018], "2013–2023" → [2013, 2023],

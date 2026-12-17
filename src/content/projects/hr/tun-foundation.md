@@ -2,7 +2,7 @@
 title: "Zaklada TUN: zemljište i domovi za raseljene obitelji, Armenija"
 slug: tun-foundation
 lang: hr
-category: [strategy, design]
+category: [planning, engagement]
 year: "2023–present"
 city: Okolica Erevana
 country: Armenija

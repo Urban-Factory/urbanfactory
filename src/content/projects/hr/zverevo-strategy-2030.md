@@ -2,7 +2,7 @@
 title: "Strategija društveno-gospodarskog razvoja grada Zvereva do 2030."
 slug: zverevo-strategy-2030
 lang: hr
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2018"
 city: Zverevo
 country: Rusija

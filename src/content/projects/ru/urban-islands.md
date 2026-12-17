@@ -2,7 +2,7 @@
 title: "Городские острова: модульный микропарк"
 slug: urban-islands
 lang: ru
-category: [design, engagement]
+category: [engagement]
 year: "2013–2015"
 city: Ростов-на-Дону
 country: Россия

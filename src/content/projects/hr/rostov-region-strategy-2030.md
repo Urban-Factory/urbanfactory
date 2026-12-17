@@ -2,7 +2,7 @@
 title: "Prometno poglavlje Strategije društveno-gospodarskog razvoja Rostovske oblasti do 2030."
 slug: rostov-region-strategy-2030
 lang: hr
-category: [strategy]
+category: [planning]
 year: "2018"
 city: Rostov na Donu
 country: Rusija

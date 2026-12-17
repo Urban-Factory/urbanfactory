@@ -2,7 +2,7 @@
 title: "Бульвар Колесникова"
 slug: kolesnikov-boulevard
 lang: ru
-category: [design, engagement]
+category: [engagement]
 year: "2018–2019"
 city: Зверево
 country: Россия

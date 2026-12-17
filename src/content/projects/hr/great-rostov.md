@@ -2,7 +2,7 @@
 title: "Aglomeracija Rostov: jedinstveni tračnički sustav i kolodvor brze željeznice"
 slug: great-rostov
 lang: hr
-category: [strategy]
+category: [planning]
 year: "2016–2019"
 city: Rostovska aglomeracija
 country: Rusija

@@ -2,7 +2,7 @@
 title: "Велопешеходный мост на площади Гагарина"
 slug: gagarin-bridge
 lang: ru
-category: [design, strategy]
+category: [engagement, planning]
 year: "2013–2015"
 city: Ростов-на-Дону
 country: Россия

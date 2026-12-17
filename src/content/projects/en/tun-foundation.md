@@ -2,7 +2,7 @@
 title: "TUN Foundation: land and homes for displaced families, Armenia"
 slug: tun-foundation
 lang: en
-category: [strategy, design]
+category: [planning, engagement]
 year: "2023–present"
 city: Yerevan region
 country: Armenia

@@ -2,7 +2,7 @@
 title: "Транспортный раздел Стратегии социально-экономического развития города Ростова-на-Дону до 2035 года"
 slug: rostov-on-don-strategy-2035
 lang: ru
-category: [strategy]
+category: [planning]
 year: "2018"
 city: Ростов-на-Дону
 country: Россия

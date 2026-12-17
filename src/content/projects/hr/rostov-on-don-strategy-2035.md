@@ -2,7 +2,7 @@
 title: "Prometno poglavlje Strategije društveno-gospodarskog razvoja grada Rostova na Donu do 2035."
 slug: rostov-on-don-strategy-2035
 lang: hr
-category: [strategy]
+category: [planning]
 year: "2018"
 city: Rostov na Donu
 country: Rusija

@@ -2,7 +2,7 @@
 title: "Urban Islands: a modular micro-park"
 slug: urban-islands
 lang: en
-category: [design, engagement]
+category: [engagement]
 year: "2013–2015"
 city: Rostov-on-Don
 country: Russia

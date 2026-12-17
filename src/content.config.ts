@@ -5,7 +5,7 @@ import { z } from 'astro/zod';
 // ID записи = путь файла (en/rostov-tram), а не поле slug: иначе версии на разных языках с одинаковым slug перезаписывают друг друга
 const byPath = ({ entry }: { entry: string }) => entry.replace(/\.mdx?$/, '');
 
-const category = z.enum(['engagement', 'strategy', 'design']);
+const category = z.enum(['planning', 'investment', 'engagement']);
 
 // Проекты: src/content/projects/<lang>/<slug>.md — по одному файлу на язык.
 // Шаблон для нового проекта: src/content/project.template.md

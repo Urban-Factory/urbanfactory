@@ -2,7 +2,7 @@
 title: "Rostov Tram: from network concept to city-wide programme"
 slug: rostov-tram
 lang: en
-category: [strategy, design]
+category: [planning, engagement]
 year: "2013–2023"
 city: Rostov-on-Don
 country: Russia

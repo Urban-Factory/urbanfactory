@@ -2,7 +2,7 @@
 title: "Cycling Rostov-on-Don"
 slug: cycling-rostov-on-don
 lang: en
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2014–2023"
 city: Rostov-on-Don
 country: Russia

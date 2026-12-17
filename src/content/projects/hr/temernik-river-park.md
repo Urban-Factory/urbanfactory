@@ -2,7 +2,7 @@
 title: "Park uz rijeku Temernik"
 slug: temernik-river-park
 lang: hr
-category: [design, strategy, engagement]
+category: [engagement, planning]
 year: "2017–2019"
 city: Rostov na Donu
 country: Rusija

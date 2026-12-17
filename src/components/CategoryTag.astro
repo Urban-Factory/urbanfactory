@@ -2,12 +2,12 @@
 import { useTranslations, type Lang } from '../i18n/ui';
 
 interface Props {
-  category: 'engagement' | 'strategy' | 'design';
+  category: 'planning' | 'investment' | 'engagement';
   lang: Lang;
 }
 const { category, lang } = Astro.props;
 const t = useTranslations(lang);
-const dot = { engagement: 'bg-red', strategy: 'bg-blue', design: 'bg-wheat' }[category];
+const dot = { planning: 'bg-red', investment: 'bg-blue', engagement: 'bg-wheat' }[category];
 ---
 
 <span class="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.1em] text-ink uppercase font-display">

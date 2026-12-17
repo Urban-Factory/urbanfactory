@@ -2,7 +2,7 @@
 title: "Gagarin Square cycle and pedestrian bridge"
 slug: gagarin-bridge
 lang: en
-category: [design, strategy]
+category: [engagement, planning]
 year: "2013–2015"
 city: Rostov-on-Don
 country: Russia

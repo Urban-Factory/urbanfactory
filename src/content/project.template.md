@@ -4,7 +4,7 @@
 title: "Project title"
 slug: project-slug
 lang: en                      # en | hr | ru
-category: [engagement]        # engagement | strategy | design — можно несколько
+category: [engagement]        # planning | investment | engagement — можно несколько
 year: "2024"                  # или диапазон "2018–2019"
 city: Zagreb
 country: Croatia

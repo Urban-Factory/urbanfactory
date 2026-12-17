@@ -2,7 +2,7 @@
 title: "Kolesnikov Boulevard"
 slug: kolesnikov-boulevard
 lang: en
-category: [design, engagement]
+category: [engagement]
 year: "2018–2019"
 city: Zverevo
 country: Russia

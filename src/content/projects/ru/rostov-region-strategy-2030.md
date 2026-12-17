@@ -2,7 +2,7 @@
 title: "Транспортный раздел Стратегии социально-экономического развития Ростовской области до 2030 года"
 slug: rostov-region-strategy-2030
 lang: ru
-category: [strategy]
+category: [planning]
 year: "2018"
 city: Ростов-на-Дону
 country: Россия

@@ -2,7 +2,7 @@
 title: "Šetalište Kolesnikova"
 slug: kolesnikov-boulevard
 lang: hr
-category: [design, engagement]
+category: [engagement]
 year: "2018–2019"
 city: Zverevo
 country: Rusija

@@ -2,7 +2,7 @@
 title: "Biciklističko-pješački most na Trgu Gagarina"
 slug: gagarin-bridge
 lang: hr
-category: [design, strategy]
+category: [engagement, planning]
 year: "2013–2015"
 city: Rostov na Donu
 country: Rusija

@@ -15,7 +15,9 @@ export function getStaticPaths() {
 const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 const projects = await getProjects(lang);
-const dot = { engagement: 'bg-red', strategy: 'bg-blue', design: 'bg-wheat' } as const;
+const dot = { planning: 'bg-red', investment: 'bg-blue', engagement: 'bg-wheat' } as const;
+// Кнопку направления без кейсов не показываем
+const usedCategories = categories.filter((c) => projects.some((p) => p.data.category.includes(c)));
 // Фильтр «Public sector» работает как ещё одна категория в data-cats (адрес #public-sector)
 const publicSector = 'public-sector';
 const isPublicSector = (p: Project) => p.data.sector === 'public' || p.data.sector === 'ngo';
@@ -38,7 +40,7 @@ const availableDocs = docs.filter((d) => d.file !== undefined);
       <div class="flex flex-wrap gap-2" role="group" aria-label={t('projects.filter.label')}>
         <button type="button" data-cat="all" aria-pressed="true" class="filter-btn">{t('projects.filter.all')}</button>
         {
-          categories.map((c) => (
+          usedCategories.map((c) => (
             <button type="button" data-cat={c} aria-pressed="false" class="filter-btn">
               <span class:list={['h-2.5 w-2.5', dot[c]]} aria-hidden="true" />
               {t(`cat.${c}`)}

@@ -2,7 +2,7 @@
 title: "Great Rostov: agglomeration rail and a high-speed rail station"
 slug: great-rostov
 lang: en
-category: [strategy]
+category: [planning]
 year: "2016–2019"
 city: Rostov agglomeration
 country: Russia

@@ -2,7 +2,7 @@
 title: "Большой Ростов: агломерационный рельсовый транспорт и вокзал ВСМ"
 slug: great-rostov
 lang: ru
-category: [strategy]
+category: [planning]
 year: "2016–2019"
 city: Ростовская агломерация
 country: Россия

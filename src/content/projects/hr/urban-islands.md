@@ -2,7 +2,7 @@
 title: "Urbani otoci: modularni mikropark"
 slug: urban-islands
 lang: hr
-category: [design, engagement]
+category: [engagement]
 year: "2013–2015"
 city: Rostov na Donu
 country: Rusija

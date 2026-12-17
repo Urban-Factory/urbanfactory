@@ -2,7 +2,7 @@
 title: "Стратегия социально-экономического развития города Зверево до 2030 года"
 slug: zverevo-strategy-2030
 lang: ru
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2018"
 city: Зверево
 country: Россия

@@ -2,7 +2,7 @@
 title: "Rostovski tramvaj: od koncepta mreže do gradskog programa"
 slug: rostov-tram
 lang: hr
-category: [strategy, design]
+category: [planning, engagement]
 year: "2013–2023"
 city: Rostov na Donu
 country: Rusija

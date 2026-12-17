@@ -2,7 +2,7 @@
 title: "Ростов 300"
 slug: rostov-300
 lang: ru
-category: [engagement, strategy]
+category: [engagement, planning]
 year: "2020"
 city: Ростов-на-Дону
 country: Россия

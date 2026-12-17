@@ -2,7 +2,7 @@
 title: "Фонд TUN: земля и дома для вынужденно перемещённых семей, Армения"
 slug: tun-foundation
 lang: ru
-category: [strategy, design]
+category: [planning, engagement]
 year: "2023–present"
 city: Окрестности Еревана
 country: Армения

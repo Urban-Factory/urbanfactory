@@ -2,7 +2,7 @@
 title: "Велосипедизация Ростова-на-Дону"
 slug: cycling-rostov-on-don
 lang: ru
-category: [strategy, engagement]
+category: [planning, engagement]
 year: "2014–2023"
 city: Ростов-на-Дону
 country: Россия
