@@ -7,7 +7,9 @@ import { hr } from './copy.hr.ts';
 import { ru } from './copy.ru.ts';
 
 type Item = { title: string; text: string };
-type Block = { intro: string; formats: string[] };
+type Group = { title: string; items: string[] };
+// planning и engagement: форматы сгруппированы (задание 19.12.2026)
+type GroupedBlock = { intro: string; groups: Group[] };
 
 export interface PageCopy {
   services: {
@@ -15,7 +17,7 @@ export interface PageCopy {
     lead: string;
     analysis: { eyebrow: string; title: string; intro: string; questions: [string, string, string]; result: string; cta: string; subject: string; mapAlt: string; mapCaption: string };
     // investment: заголовок об опыте и три абзаца вместо intro (решение Михаила 19.12.2026)
-    blocks: { planning: Block; engagement: Block; investment: { headline: string; paras: string[]; formats: string[] } };
+    blocks: { planning: GroupedBlock; engagement: GroupedBlock; investment: { headline: string; paras: string[]; formats: string[] } };
     assetTypesTitle: string;
     assetTypes: string[];
     feature: { title: string; text: string; note: string };
@@ -51,7 +53,7 @@ export const en: PageCopy = {
       title: 'First, understand the place',
       intro: 'Before any strategy or investment we answer three questions:',
       questions: ['What is allowed here', 'How people and goods get here', 'What will surround this place in ten years'],
-      result: 'You receive a short report with maps.',
+      result: 'You receive a short report with maps. The site analysis is a paid service; the first conversation, where we agree on its scope, is free.',
       cta: 'Request a site analysis',
       subject: 'Site analysis',
       mapAlt: 'Schematic map of a site with numbered points: planning conditions, access by tram and road, and development planned around it',
@@ -60,24 +62,44 @@ export const en: PageCopy = {
     blocks: {
       planning: {
         intro:
-          'Urban Factory prepares strategies built to fit real budgets — from development strategies for small towns to tram, rail and cycling networks for a metropolitan region, and housing programmes for cities, developers and non-profits. Every project is checked against real costs, real operators and real timelines, so it is ready for implementation from day one. Traffic analyses are built with open-source tools and AI: the client receives a model to check and rerun on its own.',
-        formats: [
-          'Urban research: surveys, mobility data, stakeholder interviews',
-          'Development strategies at every scale: district, city, agglomeration, region',
-          'Public transport: tram and light rail, urban and suburban rail, bus and trolleybus; interchanges and integrated fares',
-          'Active mobility: walking and cycling networks',
-          'Housing programmes',
-          'Project economics and partnership models',
-          'Briefs and documentation for design competitions and tenders',
-          'Sustainable urban mobility plans (SUMP)',
-          'Transport and parking studies',
-          'Traffic modelling and microsimulation of intersections and networks',
-          'Traffic counts from video with automatic detection of vehicles and pedestrians',
-          'Traffic impact assessment of new developments and site evaluation',
-          'Accessibility analysis: public transport, walking and cycling (15-minute city)',
-          'Analytical groundwork for spatial plans: existing conditions, scenarios, indicators',
-          'Feasibility studies and cost-benefit analysis (CBA)',
-          'Preparation and management of EU projects',
+          'Urban Factory prepares strategies built to fit real budgets — from development strategies for small towns to tram, rail and cycling networks for a metropolitan region, and housing programmes for cities and developers. Every project is checked against real costs, real operators and real timelines, so it is ready for implementation from day one. Traffic analyses are built with open-source tools and AI: the client receives a model to check and rerun on its own.',
+        groups: [
+          {
+            title: 'Strategy and research',
+            items: [
+              'Development strategies at every scale: district, city, agglomeration, region',
+              'Urban research: surveys, mobility data, stakeholder interviews',
+              'Analytical groundwork for spatial plans: existing conditions, scenarios, indicators',
+              'Housing programmes',
+            ],
+          },
+          {
+            title: 'Public transport and active mobility',
+            items: [
+              'Public transport: tram and light rail, urban and suburban rail, bus and trolleybus; interchanges and integrated fares',
+              'Walking and cycling networks',
+              'Sustainable urban mobility plans (SUMP)',
+            ],
+          },
+          {
+            title: 'Traffic analysis and data',
+            items: [
+              'Transport and parking studies',
+              'Traffic modelling and microsimulation of intersections and networks',
+              'Traffic counts from video with automatic detection of vehicles and pedestrians',
+              'Traffic impact assessment of new developments',
+              'Accessibility analysis: public transport, walking and cycling (15-minute city)',
+            ],
+          },
+          {
+            title: 'Funding and documentation',
+            items: [
+              'Feasibility studies and cost-benefit analysis (CBA)',
+              'Project economics and partnership models',
+              'Preparation and management of EU projects',
+              'Briefs and documentation for design competitions and tenders',
+            ],
+          },
         ],
       },
       investment: {
@@ -89,30 +111,41 @@ export const en: PageCopy = {
         ],
         formats: [
           'Site and asset analysis: spatial plans, location information (lokacijska informacija), accessibility',
+          'Pre-purchase due diligence: planning conditions, restrictions and risks',
+          'Best use of a site: what is most worth building and in what volume',
           'Planning of sites and assets: industrial, tourism and port areas; internal layout',
           'Calculations and investment support',
-          'Support for foreign investors: how processes work in Croatia',
-          'A network of partners for larger assets: agencies, brokers, lawyers, builders',
+          'Sale and purchase of properties as a registered real estate agency',
+          'Support for foreign investors: how processes work in Croatia; a network of lawyers, builders and partner agencies',
         ],
       },
       engagement: {
         intro:
-          'Change in a city starts with conversation. We run events and participatory processes and design streets, parks and waterfronts together with the people who will use them — from the first workshop to a concept and a competition brief.',
-        formats: [
-          'City festivals and public-space events',
-          'Forums, conferences and expert sessions',
-          'Participatory workshops and community engagement',
-          'International exchange of experience and study visits',
-          'Discussion series and video interviews',
-          'Government relations: municipalities, regional and national authorities',
-          'Partnerships with business, universities and NGOs',
-          'Concepts for streets, squares and boulevards',
-          'Parks, rivers and waterfronts',
-          'Transport design concepts: tram redesign, a cycle and pedestrian bridge',
-          'Settlement planning',
-          'Modular and temporary installations',
-          'Participatory design',
-          '3D visualisation and video simulation of traffic and public spaces',
+          'Change in a city starts with conversation. We run events and participatory processes and design streets, parks and waterfronts together with the people who will use them — from the first workshop to a concept, a competition brief and custom-made urban furniture.',
+        groups: [
+          {
+            title: 'Engagement',
+            items: [
+              'City festivals and public-space events',
+              'Forums, conferences and expert sessions',
+              'Participatory workshops and community engagement',
+              'Discussion series and video interviews',
+              'Working with municipalities and public authorities during project preparation',
+              'Partnerships with business, universities and NGOs',
+            ],
+          },
+          {
+            title: 'Design',
+            items: [
+              'Concepts for streets, squares and boulevards',
+              'Parks, rivers and waterfronts',
+              'Transport design concepts',
+              'Participatory design',
+              'Modular and temporary installations',
+              'Custom-made urban furniture',
+              '3D visualisation and video simulation of traffic and public spaces',
+            ],
+          },
         ],
       },
     },
