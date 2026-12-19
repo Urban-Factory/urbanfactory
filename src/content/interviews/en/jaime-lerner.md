@@ -6,8 +6,11 @@ person: "Jaime Lerner"
 date: "14 April 2016"
 place: "Jaime Lerner Arquitetos Associados studio, Curitiba, Brazil"
 summary: "An evening conversation with the architect of Curitiba in his studio: the birth of bus rapid transit, living close to work, the courage to start, and why mobility and the economy cannot be separated."
-cover: ../../../assets/media/jaime-lerner/01.jpg
-coverAlt: "The green courtyard of Jaime Lerner's studio in Curitiba at night, with lit glass-walled buildings among trees"
+cover: ../../../assets/media/jaime-lerner/04.jpg
+coverAlt: "The open-plan studio with desks, computers and stacks of papers, surrounded by windows looking out onto trees"
+cardCover: ../../../assets/media/jaime-lerner/05.jpg
+cardCoverAlt: "Jaime Lerner sketching at a table while Mihail Veklenko watches; next to them, his line sketch of Curitiba's transport plan with trunk lines crossing the centre and rings of connecting routes"
+cardCoverPosition: "10% 50%"
 related: [rostov-tram, great-rostov]
 order: 1
 ---
@@ -143,9 +146,6 @@ J. L.: Thank you, it was a pleasure chatting with you. I hope I will be able to 
 
 ![Jaime Lerner and Mihail Veklenko shaking hands in the studio in the evening](../../../assets/media/jaime-lerner/06.jpg)
 *Jaime Lerner and Mihail Veklenko after the conversation*
-
-![The open-plan studio with desks, computers and stacks of papers, surrounded by windows looking out onto trees](../../../assets/media/jaime-lerner/04.jpg)
-*Inside the studio, where Lerner's team works*
 
 ## About Jaime Lerner
 

@@ -23,6 +23,9 @@ const m = item.data;
 const { Content } = await render(item);
 const projects = await getProjects(lang);
 const related = projects.filter((p) => m.related.includes(p.data.slug));
+// Обложка не шире своего реального размера (маленькие фото не растягиваются)
+const coverW = m.cover?.width ?? 2000;
+const coverWidths = [480, 800, 1200, 1600, 2000].filter((w) => w < coverW).concat(Math.min(coverW, 2000));
 ---
 
 <Base lang={lang} title={`${m.title} — Urban Factory`} description={m.summary}>
@@ -40,10 +43,11 @@ const related = projects.filter((p) => m.related.includes(p.data.slug));
           <Image
             src={m.cover}
             alt={m.coverAlt ?? ''}
-            widths={[480, 800, 1200, 1600, 2000]}
-            sizes="(min-width: 1440px) 1344px, 100vw"
+            widths={coverWidths}
+            sizes={`(min-width: 1440px) ${Math.min(coverW, 1344)}px, (min-width: ${coverW}px) ${coverW}px, 100vw`}
             loading="eager"
             fetchpriority="high"
+            style={`max-width: ${coverW}px`}
             class="max-h-[80vh] w-full object-cover"
           />
         </div>

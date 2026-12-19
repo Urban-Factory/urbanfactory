@@ -6,8 +6,11 @@ person: "Jaime Lerner"
 date: "14. travnja 2016."
 place: "Studio Jaime Lerner Arquitetos Associados, Curitiba, Brazil"
 summary: "Večernji razgovor s arhitektom Curitibe u njegovu studiju: rođenje brzog autobusnog prijevoza, život blizu posla, hrabrost da se započne i zašto se mobilnost ne može odvojiti od gospodarstva."
-cover: ../../../assets/media/jaime-lerner/01.jpg
-coverAlt: "Zeleno dvorište studija Jaimea Lernera u Curitibi noću: osvijetljene staklene zgrade među drvećem"
+cover: ../../../assets/media/jaime-lerner/04.jpg
+coverAlt: "Prostran studio sa stolovima, računalima i hrpama papira, a uokolo prozori s pogledom na drveće"
+cardCover: ../../../assets/media/jaime-lerner/05.jpg
+cardCoverAlt: "Jaime Lerner crta za stolom, a Mihail Veklenko promatra; pokraj njih – njegova skica prometne sheme Curitibe: magistralne linije presijecaju središte, a oko njih su prstenovi povezujućih linija"
+cardCoverPosition: "10% 50%"
 related: [rostov-tram, great-rostov]
 order: 1
 ---
@@ -143,9 +146,6 @@ J. L.: Hvala, bilo mi je drago razgovarati s vama. Nadam se da ću jednoga dana 
 
 ![Jaime Lerner i Mihail Veklenko rukuju se u studiju navečer](../../../assets/media/jaime-lerner/06.jpg)
 *Jaime Lerner i Mihail Veklenko nakon razgovora*
-
-![Prostran studio sa stolovima, računalima i hrpama papira, a uokolo prozori s pogledom na drveće](../../../assets/media/jaime-lerner/04.jpg)
-*U studiju u kojem radi Lernerov tim*
 
 ## O Jaimeu Lerneru
 

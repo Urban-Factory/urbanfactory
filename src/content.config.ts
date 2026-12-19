@@ -71,6 +71,9 @@ const interviews = defineCollection({
       summary: z.string(),
       cover: image().optional(),
       coverAlt: z.string().optional(),
+      cardCover: image().optional(), // картинка карточки на странице Media; иначе cover
+      cardCoverAlt: z.string().optional(),
+      cardCoverPosition: z.string().optional(), // object-position картинки в карточке, напр. "10% 50%"
       firstPublished: z.object({ label: z.string(), url: z.url().optional() }).optional(),
       related: z.array(z.string()).default([]), // slug проектов
       order: z.number().default(100),
