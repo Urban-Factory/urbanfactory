@@ -24,7 +24,7 @@ gallery:
   - src: ../../../assets/projects/rostov-tram/01.jpg
     alt: "Три концептуальных эскиза редизайна Tatra T3: past, present, future"
   - src: ../../../assets/projects/rostov-tram/cover.jpg
-    alt: "Один из трёх концептуальных эскизов — вариант „future“"
+    alt: "Один из трёх концептуальных эскизов — вариант «future»"
   - src: ../../../assets/projects/rostov-tram/02.jpg
     alt: "Эскиз обновлённого трамвая Tatra T3 в оранжевом и синем цветах"
   - src: ../../../assets/projects/rostov-tram/03.jpg

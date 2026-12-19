@@ -15,7 +15,7 @@ summary: "Mihail Veklenko bio je član radne skupine za prometno poglavlje strat
 results:
   - "Strategija usvojena odlukom Gradske dume Rostova na Donu br. 603 od 21. prosinca 2018."
   - "Dio materijala koje je pripremio Mihail Veklenko ušao je u prometno poglavlje usvojene strategije"
-  - "Pristup se oslanja na koncept tramvajske mreže Urban Factoryja"
+  - "Pristup se oslanja na koncept tramvajske mreže agencije Urban Factory"
 cover: ../../../assets/projects/rostov-on-don-strategy-2035/cover.jpg
 coverAlt: "Shema predložene mreže tramvaja i lake gradske željeznice na karti Rostova na Donu, sa stajalištima regionalnih gradskih vlakova i parkiralištima P+R"
 featured: false
@@ -46,7 +46,7 @@ Materijali su predlagali:
 - inteligentni prometni sustav;
 - fleksibilnu bezgotovinsku tarifu.
 
-Pristup se oslanja na koncept tramvajske mreže Urban Factoryja — vidi [Rostovski tramvaj](../rostov-tram/).
+Pristup se oslanja na koncept tramvajske mreže agencije Urban Factory — vidi [Rostovski tramvaj](../rostov-tram/).
 
 ## Rezultat
 

@@ -53,7 +53,7 @@ export const en: PageCopy = {
       title: 'First, understand the place',
       intro: 'Before any strategy or investment we answer three questions:',
       questions: ['What is allowed here', 'How people and goods get here', 'What will surround this place in ten years'],
-      result: 'You receive a short report with maps. The site analysis is a paid service; the first conversation, where we agree on its scope, is free.',
+      result: 'You receive a short report with maps. The site analysis is a paid service; the first consultation, where we agree on its scope, is free.',
       cta: 'Request a site analysis',
       subject: 'Site analysis',
       mapAlt: 'Schematic map of a site with numbered points: planning conditions, access by tram and road, and development planned around it',
@@ -62,7 +62,7 @@ export const en: PageCopy = {
     blocks: {
       planning: {
         intro:
-          'Urban Factory prepares strategies built to fit real budgets — from development strategies for small towns to tram, rail and cycling networks for a metropolitan region, and housing programmes for cities and developers. Every project is checked against real costs, real operators and real timelines, so it is ready for implementation from day one. Traffic analyses are built with open-source tools and AI: the client receives a model to check and rerun on its own.',
+          'We prepare strategies built to fit real budgets — from development strategies for small towns to tram, rail and cycling networks for a metropolitan region, and housing programmes for cities and developers. We check every project against real costs, real operators and real timelines, so it is ready for implementation from day one. We build traffic analyses with open-source tools and AI: the client receives a model to check and rerun on its own.',
         groups: [
           {
             title: 'Strategy and research',
@@ -110,10 +110,10 @@ export const en: PageCopy = {
           'Today every property passes both tests — investment and urban. Together with our partners we take a project from site selection to permits and sale.',
         ],
         formats: [
-          'Site and asset analysis: spatial plans, location information (lokacijska informacija), accessibility',
+          'Site and property analysis: spatial plans, location information (lokacijska informacija), accessibility',
           'Pre-purchase due diligence: planning conditions, restrictions and risks',
           'Best use of a site: what is most worth building and in what volume',
-          'Planning of sites and assets: industrial, tourism and port areas; internal layout',
+          'Planning of sites and properties: industrial, tourism and port areas; internal layout',
           'Calculations and investment support',
           'Sale and purchase of properties as a registered real estate agency',
           'Support for foreign investors: how processes work in Croatia; a network of lawyers, builders and partner agencies',
@@ -149,8 +149,8 @@ export const en: PageCopy = {
         ],
       },
     },
-    assetTypesTitle: 'Types of assets',
-    assetTypes: ['Marinas and private ports', 'Hotels and tourism', 'Production and logistics sites', 'Development land', 'Other commercial assets', 'Shopping centres'],
+    assetTypesTitle: 'Property types',
+    assetTypes: ['Marinas and private ports', 'Hotels and tourism properties', 'Production and logistics sites', 'Development land', 'Other commercial properties', 'Shopping centres'],
     feature: {
       title: 'Urban furniture',
       text: 'We furnish the street like an interior: seating, shade, greenery and stops shaped around people and place.',
@@ -164,8 +164,8 @@ export const en: PageCopy = {
       caption: 'Illustrative schemes, not the actual properties.',
       subject: 'Enquiry',
       items: [
-        { id: 'marinas', count: 3, type: 'Marinas & private ports', region: 'Dalmatia', text: 'Marinas and private ports on the Adriatic coast.' },
-        { id: 'hotels', count: 2, type: 'Hotels & tourism properties', region: 'Dalmatia', text: 'Hotels on the Adriatic coast.' },
+        { id: 'marinas', count: 3, type: 'Marinas and private ports', region: 'Dalmatia', text: 'Marinas and private ports on the Adriatic coast.' },
+        { id: 'hotels', count: 2, type: 'Hotels and tourism properties', region: 'Dalmatia', text: 'Hotels on the Adriatic coast.' },
         { id: 'land', count: 2, type: 'Development land', region: 'Zagreb', text: 'Development land for sale.' },
         { id: 'commercial', count: 2, type: 'Other commercial properties', region: 'Zagreb / Zagreb region', text: 'Commercial properties.' },
         { id: 'shopping', count: 1, type: 'Shopping centres', region: 'Zagreb', text: 'A shopping centre for sale in Zagreb. Information on request.' },

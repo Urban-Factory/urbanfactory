@@ -63,7 +63,7 @@ const en = {
   'home.dir.planning.text':
     'City and territorial strategies, public transport and cycling networks, housing programmes — built to fit real budgets and real operators.',
   'home.dir.investment.text':
-    'We read a site or a territory the way a city planner does — plans, access, surroundings — and turn it into numbers you can decide on.',
+    'Sites and territories read the way a city planner reads them — plans, access, surroundings — and turned into numbers you can decide on.',
   'home.dir.engagement.text':
     'Festivals, forums and participatory processes; streets, parks and public spaces designed together with the people who will use them.',
   'home.dir.more': 'More about this direction',
@@ -117,7 +117,7 @@ const en = {
   'cta.write': 'Get in touch',
   'cta.other': 'All contacts',
 
-  'footer.company': 'MAVEK design d.o.o.',
+  'footer.company': 'MAVEK DIZAJN d.o.o.',
   'footer.oib': 'OIB',
   'footer.follow': 'Follow',
   'footer.write': 'Get in touch',
@@ -151,10 +151,10 @@ const en = {
 
   'services.meta.description':
     'Site analysis, Planning & Mobility, Development & Investment, Engagement & Design — what Urban Factory does: SUMP, transport studies, traffic modelling, site and investment analysis, public spaces and urban furniture.',
-  'services.formats': 'Formats',
+  'services.formats': 'What we do',
   'services.projects': 'Projects',
   'services.note':
-    'Documentation that requires a licensed engineer\'s signature (such as traffic management plans) is prepared with a licensed partner.',
+    'We prepare documentation that requires a licensed engineer\'s signature (such as traffic management plans) together with a licensed partner.',
 
   'agency.history': 'History',
   'agency.principles': 'Principles',
@@ -255,14 +255,14 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'home.hero.cta': 'Pogledajte projekte',
 
     'home.directions.eyebrow': 'Područja rada',
-    'home.directions.title': 'Tri smjera, jedan proces',
+    'home.directions.title': 'Tri područja rada, jedan proces',
     'home.dir.planning.text':
       'Strategije gradova i područja, mreže javnog prijevoza i biciklističke mreže, stambeni programi — prilagođeni stvarnim proračunima i stvarnim operaterima.',
     'home.dir.investment.text':
-      'Lokaciju ili područje čitamo očima urbanista — planovi, pristup, okruženje — i pretvaramo to u brojke za odluku.',
+      'Lokacije i područja pročitani očima urbanista — planovi, pristup, okruženje — i pretvoreni u brojke za odluku.',
     'home.dir.engagement.text':
       'Festivali, forumi i participativni procesi; ulice, parkovi i javni prostori projektirani zajedno s ljudima koji će ih koristiti.',
-    'home.dir.more': 'Više o ovom smjeru',
+    'home.dir.more': 'Više o ovom području rada',
 
     'home.public.eyebrow': 'Javni sektor',
     'home.public.title': 'Za gradove i općine',
@@ -309,11 +309,11 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'country.brazil': 'Brazil',
 
     'home.cta.title': 'Želite provjeriti svoj projekt?',
-    'home.cta.text': 'Opišite nam ga — pokazat ćemo kako vam možemo pomoći. Prve konzultacije su besplatne.',
+    'home.cta.text': 'Opišite nam ga — pokazat ćemo kako vam možemo pomoći. Prve su konzultacije besplatne.',
     'cta.write': 'Javite se',
     'cta.other': 'Svi kontakti',
 
-    'footer.company': 'MAVEK design d.o.o.',
+    'footer.company': 'MAVEK DIZAJN d.o.o.',
     'footer.oib': 'OIB',
     'footer.follow': 'Društvene mreže',
     'footer.write': 'Javite se',
@@ -322,11 +322,11 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'projects.meta.description':
       'Projekti agencije Urban Factory: koncepti tramvajske i biciklističke mreže, strategije gradova, parkovi, šetališta, festivali i međunarodna razmjena.',
     'projects.lead': '{n} projekata od 2013. — od prvih festivala do programa za cijeli grad.',
-    'projects.filter.label': 'Filtriraj po smjeru',
+    'projects.filter.label': 'Filtriraj po području rada',
     'projects.filter.all': 'Svi',
     'projects.filter.sector': 'Filtriraj po sektoru',
     'projects.filter.public': 'Javni sektor',
-    'projects.empty': 'U ovom smjeru još nema projekata.',
+    'projects.empty': 'U ovom području rada još nema projekata.',
     'projects.docs.title': 'Za natječaje',
     'projects.docs.text':
       'Popis referenci i životopis ključnog stručnjaka za natječajnu dokumentaciju.',
@@ -338,7 +338,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'project.place': 'Mjesto',
     'project.client': 'Naručitelj',
     'project.role': 'Opseg rada',
-    'project.directions': 'Smjerovi',
+    'project.directions': 'Područja rada',
     'project.results': 'Rezultati',
     'project.gallery': 'Galerija',
     'project.all': 'Svi projekti',
@@ -346,11 +346,11 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'project.prev': 'Prethodni projekt',
 
     'services.meta.description':
-      'Analiza prostora, planiranje i mobilnost, razvoj i investicije, uključivanje i dizajn — što Urban Factory radi: SUMP, prometne studije, prometno modeliranje, analiza lokacija i investicija, javni prostori i urbana oprema.',
-    'services.formats': 'Formati',
+      'Analiza lokacije, planiranje i mobilnost, razvoj i investicije, uključivanje i dizajn — što Urban Factory radi: SUMP, prometne studije, prometno modeliranje, analiza lokacija i investicija, javni prostori i urbana oprema.',
+    'services.formats': 'Što radimo',
     'services.projects': 'Projekti',
     'services.note':
-      'Dokumentaciju koja zahtijeva potpis ovlaštenog inženjera (npr. prometne elaborate) Urban Factory izrađuje s licenciranim partnerom.',
+      'Dokumentaciju koja zahtijeva potpis ovlaštenog inženjera (npr. prometne elaborate) izrađujemo s licenciranim partnerom.',
 
     'agency.history': 'Povijest',
     'agency.principles': 'Načela',
@@ -450,7 +450,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'home.dir.planning.text':
       'Стратегии городов и территорий, сети общественного транспорта и велодорожек, жилищные программы — с расчётом на реальные бюджеты и реальных операторов.',
     'home.dir.investment.text':
-      'Смотрим на участок или территорию глазами урбаниста — планы, доступ, окружение — и превращаем это в цифры для решения.',
+      'Участки и территории глазами урбаниста — планы, доступ, окружение — и цифры, по которым можно принять решение.',
     'home.dir.engagement.text':
       'Фестивали, форумы и соучаствующие процессы; улицы, парки и общественные пространства, спроектированные вместе с теми, кто будет ими пользоваться.',
     'home.dir.more': 'Подробнее о направлении',
@@ -458,7 +458,7 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'home.public.eyebrow': 'Государственный и муниципальный сектор',
     'home.public.title': 'Для городов и муниципалитетов',
     'home.public.lead':
-      'Urban Factory готовит стратегические и аналитические основания для городов, муниципалитетов и регионов — от работы с жителями и заинтересованными сторонами до технического задания и заявки на фонды ЕС.',
+      'Urban Factory готовит стратегическую и аналитическую основу для городов, муниципалитетов и регионов — от работы с жителями и заинтересованными сторонами до технического задания и заявки на фонды ЕС.',
     'home.public.item1': 'Планы устойчивой городской мобильности (SUMP): анализ, участие жителей, видение и пакет мер',
     'home.public.item2': 'Транспортные исследования и исследования парковки',
     'home.public.item3': 'Технико-экономические обоснования и анализ затрат и выгод (CBA)',
@@ -500,11 +500,11 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'country.brazil': 'Бразилия',
 
     'home.cta.title': 'Хотите проверить свой проект?',
-    'home.cta.text': 'Расскажите о нём — мы покажем, чем можем помочь. Первая консультация бесплатно.',
+    'home.cta.text': 'Расскажите о нём — мы покажем, чем можем помочь. Первая консультация бесплатная.',
     'cta.write': 'Связаться',
     'cta.other': 'Все контакты',
 
-    'footer.company': 'MAVEK design d.o.o.',
+    'footer.company': 'MAVEK DIZAJN d.o.o.',
     'footer.oib': 'OIB',
     'footer.follow': 'Соцсети',
     'footer.write': 'Связаться',
@@ -537,11 +537,11 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'project.prev': 'Предыдущий проект',
 
     'services.meta.description':
-      'Анализ территории, планирование и мобильность, развитие территорий и инвестиции, вовлечение и дизайн — что делает Urban Factory: SUMP, транспортные исследования, моделирование, анализ участков и инвестиций, общественные пространства и городская мебель.',
-    'services.formats': 'Форматы',
+      'Анализ участка, планирование и мобильность, развитие территорий и инвестиции, вовлечение и дизайн — что делает Urban Factory: SUMP, транспортные исследования, моделирование, анализ участков и инвестиций, общественные пространства и городская мебель.',
+    'services.formats': 'Что мы делаем',
     'services.projects': 'Проекты',
     'services.note':
-      'Документацию, которая требует подписи лицензированного инженера (например, проекты организации дорожного движения), Urban Factory готовит вместе с лицензированным партнёром.',
+      'Документацию, которая требует подписи лицензированного инженера (например, проекты организации дорожного движения), мы готовим вместе с лицензированным партнёром.',
 
     'agency.history': 'История',
     'agency.principles': 'Принципы',

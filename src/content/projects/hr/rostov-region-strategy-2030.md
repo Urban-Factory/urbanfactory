@@ -32,7 +32,7 @@ Brza pruga Moskva – Rostov na Donu – Adler uvrštena je u shemu prostornog p
 
 Mihail Veklenko bio je član radne skupine za prometno poglavlje strategije oblasti. Savjetovao je i pripremao materijale, a dio njih ušao je u prometno poglavlje usvojenog dokumenta. Zajedno s drugim članovima radne skupine sudjelovao je u oblikovanju konačnog teksta poglavlja.
 
-Materijali su se oslanjali na rad Urban Factoryja na regionalnoj razini:
+Materijali su se oslanjali na rad agencije Urban Factory na regionalnoj razini:
 
 - **Aglomeracijski tračnički prijevoz.** Jedinstveni tračnički sustav za gradove aglomeracije, zasnovan na postojećim tramvajskim mrežama i prigradskim prugama — koncept [Aglomeracija Rostov](../great-rostov/).
 - **Brza željeznica i novi kolodvor.** Trasa pokraj zračne luke Platov sa stajalištem ondje i novi gradski kolodvor na zapadu Rostova na Donu, dostupan novom tramvajskom linijom, kako vlakovi ne bi gubili vrijeme na prolazak kroz grad. Tramvajska linija dolazi iz koncepta tramvajske mreže ([Rostovski tramvaj](../rostov-tram/)).

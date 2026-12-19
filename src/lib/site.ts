@@ -6,7 +6,7 @@ export const contacts = {
   telegram: 'https://t.me/mveklenko',
   telegramLabel: '@mveklenko',
   addressLines: ['Strojarska cesta 20', '10000 Zagreb'],
-  company: 'MAVEK design d.o.o.',
+  company: 'MAVEK DIZAJN d.o.o.',
   oib: '13103774326',
 };
 

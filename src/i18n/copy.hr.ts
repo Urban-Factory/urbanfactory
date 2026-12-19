@@ -10,16 +10,16 @@ export const hr: PageCopy = {
       title: 'Najprije razumjeti prostor',
       intro: 'Prije svake strategije ili investicije odgovaramo na tri pitanja:',
       questions: ['Što je ovdje dopušteno', 'Kako ovamo dolaze ljudi i roba', 'Što će okruživati ovo mjesto za deset godina'],
-      result: 'Dobivate kratko izvješće s kartama. Analiza lokacije je plaćena usluga; prvi razgovor, na kojem dogovaramo njezin opseg, je besplatan.',
-      cta: 'Zatražite analizu prostora',
-      subject: 'Analiza prostora',
+      result: 'Dobivate kratko izvješće s kartama. Analiza lokacije plaćena je usluga; prve konzultacije, na kojima dogovaramo njezin opseg, besplatne su.',
+      cta: 'Zatražite analizu lokacije',
+      subject: 'Analiza lokacije',
       mapAlt: 'Shematski prikaz lokacije s brojevima: prostorni uvjeti, pristup tramvajem i cestom te planirana izgradnja u okruženju',
       mapCaption: 'Shematski primjer, nije stvarna lokacija',
     },
     blocks: {
       planning: {
         intro:
-          'Urban Factory izrađuje strategije prilagođene stvarnom proračunu — od razvojnih strategija za male gradove do tramvajskih, željezničkih i biciklističkih mreža za metropolitansku regiju te stambenih programa za gradove i developere. Svaki projekt provjeravamo stvarnim troškovima, stvarnim operaterima i stvarnim rokovima, pa je od prvog dana spreman za provedbu. Prometne analize izrađujemo otvorenim softverom uz pomoć umjetne inteligencije: naručitelj dobiva model koji sam može provjeriti i ponovno pokrenuti.',
+          'Izrađujemo strategije prilagođene stvarnom proračunu — od razvojnih strategija za male gradove do tramvajskih, željezničkih i biciklističkih mreža za metropolitansku regiju te stambenih programa za gradove i developere. Svaki projekt provjeravamo stvarnim troškovima, stvarnim operaterima i stvarnim rokovima, pa je od prvog dana spreman za provedbu. Prometne analize izrađujemo otvorenim softverom uz pomoć umjetne inteligencije: naručitelj dobiva model koji sam može provjeriti i ponovno pokrenuti.',
         groups: [
           {
             title: 'Strategije i istraživanja',
@@ -115,7 +115,7 @@ export const hr: PageCopy = {
     },
     offer: {
       title: 'Trenutno u ponudi',
-      lead: 'Nekretnine koje su trenutno dostupne preko Urban Factoryja i naše partnerske mreže. Detalji na upit.',
+      lead: 'Nekretnine koje su trenutno dostupne preko agencije Urban Factory i naše partnerske mreže. Detalji na upit.',
       cta: 'Zatražite detalje',
       ctaAll: 'Pitajte o nekretnini',
       caption: 'Shematski prikazi, ne stvarne nekretnine.',
@@ -134,7 +134,7 @@ export const hr: PageCopy = {
     history: [
       {
         year: '2013',
-        title: 'Rođeni na festivalu',
+        title: 'Rođena na festivalu',
         text: 'Urban Factory nastala je na Festivalu gradskog prostora Rostov — gradskom festivalu o javnom prostoru u Rostovu na Donu, na kojem su se prvi put pojavili ime i ideja agencije.',
       },
       {
@@ -168,7 +168,7 @@ export const hr: PageCopy = {
     principles: [
       {
         title: 'Izvedivo od samog početka',
-        text: 'Svaki koncept dolazi sa svojom ekonomikom: troškovi, prihodi, operateri i tko plaća. Za Rostov na Donu Urban Factory je predložio razvoj postojeće tramvajske mreže kao okosnice brzog javnog prijevoza grada.',
+        text: 'Svaki koncept dolazi sa svojom ekonomikom: troškovi, prihodi, operateri i tko plaća. Za Rostov na Donu Urban Factory predložila je razvoj postojeće tramvajske mreže kao okosnice brzog javnog prijevoza grada.',
       },
       {
         title: 'Grad su ljudi',
@@ -325,6 +325,6 @@ export const hr: PageCopy = {
   },
   contact: {
     title: 'Kontakt',
-    lead: 'Opišite nam svoj projekt, lokaciju ili grad. Prve konzultacije su besplatne; najbrže nas možete dobiti e-poštom.',
+    lead: 'Opišite nam svoj projekt, lokaciju ili grad. Prve su konzultacije besplatne; najbrže nas možete dobiti e-poštom.',
   },
 };
