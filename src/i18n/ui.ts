@@ -54,7 +54,8 @@ const en = {
   'home.hero.title': 'The city is the people',
   'home.hero.lead':
     'Urban Factory helps cities change together with the people who live in them — from research and strategy to public spaces, transport, site planning and investment.',
-  'home.hero.imageAlt': 'Urban Festival Rostov: people at tables and pallet furniture under yellow flags in a courtyard amphitheatre',
+  'home.hero.imageAlt': 'Mihail Veklenko speaking on stage at TEDxBolshayaSadovayaStreet, with red TEDx letters beside him',
+  'home.hero.caption': 'Mihail Veklenko · TEDxBolshayaSadovayaStreet, Rostov-on-Don, 2018',
   'home.hero.cta': 'See projects',
 
   'home.directions.eyebrow': 'Directions',
@@ -249,7 +250,8 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'home.hero.title': 'Grad su ljudi',
     'home.hero.lead':
       'Urban Factory pomaže gradovima da se mijenjaju zajedno s ljudima koji u njima žive — od istraživanja i strategije do javnih prostora, prometa, planiranja lokacija i investicija.',
-    'home.hero.imageAlt': 'Festival gradskog prostora Rostov: ljudi za stolovima i namještaj od paleta pod žutim zastavama u amfiteatru dvorišta',
+    'home.hero.imageAlt': 'Mihail Veklenko govori na pozornici TEDxBolshayaSadovayaStreet, pokraj crvenih slova TEDx',
+    'home.hero.caption': 'Mihail Veklenko · TEDxBolshayaSadovayaStreet, Rostov na Donu, 2018.',
     'home.hero.cta': 'Pogledajte projekte',
 
     'home.directions.eyebrow': 'Područja rada',
@@ -439,7 +441,8 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'home.hero.title': 'Город — это люди',
     'home.hero.lead':
       'Urban Factory помогает городам меняться вместе с людьми, которые в них живут, — от исследований и стратегии до общественных пространств, транспорта, планировки территорий и инвестиций.',
-    'home.hero.imageAlt': 'Фестиваль городской среды в Ростове-на-Дону: люди за столами и мебель из паллет под жёлтыми флагами в амфитеатре во дворе',
+    'home.hero.imageAlt': 'Михаил Векленко выступает на сцене TEDxBolshayaSadovayaStreet, рядом красные буквы TEDx',
+    'home.hero.caption': 'Михаил Векленко · TEDxBolshayaSadovayaStreet, Ростов-на-Дону, 2018',
     'home.hero.cta': 'Смотреть проекты',
 
     'home.directions.eyebrow': 'Направления',
