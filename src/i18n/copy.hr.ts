@@ -72,11 +72,26 @@ export const hr: PageCopy = {
       },
     },
     assetTypesTitle: 'Vrste objekata',
-    assetTypes: ['Marine i privatne luke', 'Hoteli i turistički objekti', 'Proizvodne i skladišne zone', 'Zemljište za razvoj', 'Ostali poslovni objekti'],
+    assetTypes: ['Marine i privatne luke', 'Hoteli i turistički objekti', 'Proizvodne i skladišne zone', 'Zemljište za razvoj', 'Ostali poslovni objekti', 'Trgovački centri'],
     feature: {
       title: 'Urbana oprema',
       text: 'Ulicu opremamo kao interijer: klupe, hlad, zelenilo i stajališta po mjeri ljudi i mjesta.',
       note: 'Izrađeno po mjeri — moguće naručiti zasebno.',
+    },
+    offer: {
+      title: 'Trenutno u ponudi',
+      lead: 'Nekretnine koje su trenutno dostupne preko Urban Factoryja i naše partnerske mreže. Detalji na upit.',
+      cta: 'Zatražite detalje',
+      ctaAll: 'Pitajte o nekretnini',
+      caption: 'Shematski prikazi, ne stvarne nekretnine.',
+      subject: 'Upit',
+      items: [
+        { id: 'marinas', count: 3, type: 'Marine i privatne luke', region: 'Dalmacija', text: 'Marine i privatne luke na jadranskoj obali.' },
+        { id: 'hotels', count: 2, type: 'Hoteli i turistički objekti', region: 'Dalmacija', text: 'Hoteli na jadranskoj obali.' },
+        { id: 'land', count: 2, type: 'Zemljište za razvoj', region: 'Zagreb', text: 'Zemljište za razvoj na prodaju.' },
+        { id: 'commercial', count: 2, type: 'Ostali poslovni objekti', region: 'Zagreb / zagrebačka regija', text: 'Poslovni objekti.' },
+        { id: 'shopping', count: 1, type: 'Trgovački centri', region: 'Zagreb', text: 'Trgovački centar na prodaju u Zagrebu. Informacije na upit.' },
+      ],
     },
   },
   agency: {

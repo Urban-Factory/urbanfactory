@@ -10,6 +10,11 @@ import { getCopy } from '../../i18n/copy';
 import { categories, formatYears, getProjects } from '../../lib/projects';
 import { localePath } from '../../lib/site';
 import territoryMap from '../../assets/services/territory-map.svg';
+import offerMarinas from '../../assets/services/offer-marinas.svg';
+import offerHotels from '../../assets/services/offer-hotels.svg';
+import offerLand from '../../assets/services/offer-land.svg';
+import offerCommercial from '../../assets/services/offer-commercial.svg';
+import offerShopping from '../../assets/services/offer-shopping.svg';
 
 export function getStaticPaths() {
   return published.map((lang) => ({ params: { lang } }));
@@ -19,6 +24,9 @@ const lang = Astro.params.lang as Lang;
 const t = useTranslations(lang);
 const c = getCopy(lang).services;
 const a = c.analysis;
+const offer = c.offer;
+// Условные схемы объектов (не реальные объекты)
+const offerImg = { marinas: offerMarinas, hotels: offerHotels, land: offerLand, commercial: offerCommercial, shopping: offerShopping };
 const projects = await getProjects(lang);
 const style = {
   planning: { bar: 'bg-red', text: 'text-red-text', n: '01' },
@@ -152,6 +160,42 @@ const style = {
               )}
             </div>
           </div>
+          {cat === 'investment' && (
+            <div id="on-offer" class="wrap scroll-mt-24 pt-section">
+              <div class="reveal max-w-3xl">
+                <p class="eyebrow text-muted">{t('cat.investment')}</p>
+                <h3 id="on-offer-title" class="mt-4 text-h2">{offer.title}</h3>
+                <p class="mt-6 text-lead text-ink/85">{offer.lead}</p>
+              </div>
+              <ul class="reveal mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {offer.items.map((item) => (
+                  <li class="flex flex-col bg-surface">
+                    <span class="block h-1.5 bg-blue" aria-hidden="true" />
+                    <Image src={offerImg[item.id]} alt="" class="h-auto w-full" />
+                    <div class="flex flex-1 flex-col p-6">
+                      {item.count > 0 && <p class="font-display text-2xl font-bold text-blue-text">×{item.count}</p>}
+                      <h4 class="mt-2 font-display text-xl leading-tight font-bold uppercase">{item.type}</h4>
+                      <p class="mt-1 text-sm text-muted">{item.region}</p>
+                      <p class="mt-4 text-ink/85">{item.text}</p>
+                      <div class="mt-auto pt-5">
+                        <Protected kind="email" text={offer.cta} subject={`${offer.subject}: ${item.type}`} class="link-arrow text-sm" />
+                      </div>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+              <p class="mt-6 text-sm text-muted">{offer.caption}</p>
+              <div class="mt-8 flex flex-col items-start gap-4">
+                <Protected
+                  kind="email"
+                  text={offer.ctaAll}
+                  subject={offer.subject}
+                  class="inline-flex min-h-14 items-center bg-ink px-8 font-display text-lg font-bold tracking-[0.08em] text-paper uppercase transition-colors hover:bg-blue hover:text-ink"
+                />
+                <NoJsContact class="font-display text-lg font-bold underline underline-offset-4" />
+              </div>
+            </div>
+          )}
         </section>
       );
     })

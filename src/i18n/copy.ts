@@ -17,6 +17,11 @@ export interface PageCopy {
     assetTypesTitle: string;
     assetTypes: string[];
     feature: { title: string; text: string; note: string };
+    // «Сейчас в продаже» (Development & Investment): обобщённо, без цен, названий и адресов; картинки условные
+    offer: {
+      title: string; lead: string; cta: string; ctaAll: string; caption: string; subject: string;
+      items: { id: 'marinas' | 'hotels' | 'land' | 'commercial' | 'shopping'; count: number; type: string; region: string; text: string }[];
+    };
   };
   // Главная = страница агентства: lead — вводный абзац блока «Подход»
   agency: {
@@ -106,11 +111,26 @@ export const en: PageCopy = {
       },
     },
     assetTypesTitle: 'Types of assets',
-    assetTypes: ['Marinas and private ports', 'Hotels and tourism', 'Production and logistics sites', 'Development land', 'Other commercial assets'],
+    assetTypes: ['Marinas and private ports', 'Hotels and tourism', 'Production and logistics sites', 'Development land', 'Other commercial assets', 'Shopping centres'],
     feature: {
       title: 'Urban furniture',
       text: 'We furnish the street like an interior: seating, shade, greenery and stops shaped around people and place.',
       note: 'Custom-made — available to order separately.',
+    },
+    offer: {
+      title: 'Currently on offer',
+      lead: 'Properties currently available through Urban Factory and our partner network. Details on request.',
+      cta: 'Request details',
+      ctaAll: 'Ask about a property',
+      caption: 'Illustrative schemes, not the actual properties.',
+      subject: 'Enquiry',
+      items: [
+        { id: 'marinas', count: 3, type: 'Marinas & private ports', region: 'Dalmatia', text: 'Marinas and private ports on the Adriatic coast.' },
+        { id: 'hotels', count: 2, type: 'Hotels & tourism properties', region: 'Dalmatia', text: 'Hotels on the Adriatic coast.' },
+        { id: 'land', count: 2, type: 'Development land', region: 'Zagreb', text: 'Development land for sale.' },
+        { id: 'commercial', count: 2, type: 'Other commercial properties', region: 'Zagreb / Zagreb region', text: 'Commercial properties.' },
+        { id: 'shopping', count: 1, type: 'Shopping centres', region: 'Zagreb', text: 'A shopping centre for sale in Zagreb. Information on request.' },
+      ],
     },
   },
   agency: {
