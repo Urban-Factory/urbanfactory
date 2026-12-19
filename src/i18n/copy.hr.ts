@@ -19,7 +19,7 @@ export const hr: PageCopy = {
     blocks: {
       planning: {
         intro:
-          'Urban Factory izrađuje strategije koje si grad može priuštiti: od razvojnih strategija za male gradove do tramvajskih, željezničkih i biciklističkih mreža za metropolitansku regiju i stambenog programa za raseljene obitelji. Rad se temelji na stvarnim proračunima, stvarnim operaterima i stvarnim rokovima. Zato se projekti od samog početka pripremaju tako da budu izvedivi. Prometne analize izrađuju se otvorenim softverom uz pomoć umjetne inteligencije, pa naručitelj dobiva model koji može sam provjeriti i ponovno pokrenuti, bez kupnje licencija.',
+          'Urban Factory izrađuje strategije prilagođene stvarnom proračunu — od razvojnih strategija za male gradove do tramvajskih, željezničkih i biciklističkih mreža za metropolitansku regiju te stambenih programa za gradove, developere i neprofitne organizacije. Svaki projekt provjeravamo stvarnim troškovima, stvarnim operaterima i stvarnim rokovima, pa je od prvog dana spreman za provedbu. Prometne analize izrađujemo otvorenim softverom uz pomoć umjetne inteligencije: naručitelj dobiva model koji sam može provjeriti i ponovno pokrenuti.',
         formats: [
           'Urbana istraživanja: ankete, podaci o mobilnosti, intervjui s dionicima',
           'Strategije razvoja na svim razinama: četvrt, grad, aglomeracija, regija',
@@ -40,8 +40,12 @@ export const hr: PageCopy = {
         ],
       },
       investment: {
-        intro:
-          'Lokaciju ili područje čitamo očima urbanista — prostorni uvjeti, pristup, okruženje — i pretvaramo to u brojke na temelju kojih možete odlučiti. Kroz mrežu partnera pomažemo pri kupnji i prodaji većih nekretnina i teritorija.',
+        headline: 'Više od 20 godina na spoju razvoja nekretnina i urbanističkog planiranja',
+        paras: [
+          'Svaku lokaciju procjenjujemo dvaput. Kao developeri — koliko će koštati i koliko će donijeti. Kao urbanisti — što će za deset godina dati stanovnicima, četvrti i gradu: posao, ugodne ulice, mjesta za život i odmor.',
+          'Naše iskustvo obuhvaća puni ciklus za investitore: pronalazak i okrupnjavanje parcela, preseljenje stanara, projektiranje, dozvole, ishođenje uporabne dozvole i prodaju. Zatim strategije gradova, promet i prostorno planiranje. Stanovanje, uredi, logistika, tržnice, trgovački i poslovni centri.',
+          'Danas svaki objekt prolazi obje provjere — investicijsku i urbanističku. S partnerima vodimo projekt od izbora lokacije do dozvola i prodaje.',
+        ],
         formats: [
           'Analiza lokacija i objekata: prostorni planovi, lokacijska informacija, dostupnost',
           'Planiranje lokacija i objekata: industrijske, turističke i lučke zone; unutarnji raspored',
@@ -132,12 +136,12 @@ export const hr: PageCopy = {
     ],
     principles: [
       {
-        title: 'Grad su ljudi',
-        text: 'Svaki projekt počinje i završava s ljudima koji žive u tom mjestu. Njihovo znanje glavni je izvor.',
+        title: 'Izvedivo od samog početka',
+        text: 'Svaki koncept dolazi sa svojom ekonomikom: troškovi, prihodi, operateri i tko plaća. Za Rostov na Donu Urban Factory je predložio razvoj postojeće tramvajske mreže kao okosnice brzog javnog prijevoza grada.',
       },
       {
-        title: 'Izvedivo od samog početka',
-        text: 'Rješenja koja odgovaraju stvarnom proračunu i stvarnom operateru. Za Rostov na Donu Urban Factory predložila je razvoj postojeće tramvajske mreže umjesto metroa koji si grad ne bi mogao priuštiti.',
+        title: 'Grad su ljudi',
+        text: 'Svaki projekt počinje i završava s ljudima koji žive u tom mjestu. Njihovo znanje glavni je izvor.',
       },
       {
         title: 'Prevoditelji između svjetova',
@@ -290,6 +294,6 @@ export const hr: PageCopy = {
   },
   contact: {
     title: 'Kontakt',
-    lead: 'Pišite o svom gradu, ulici, rijeci ili projektu. Najbolje je javiti se e-poštom.',
+    lead: 'Opišite nam svoj projekt, lokaciju ili grad. Prve konzultacije su besplatne; najbrže nas možete dobiti e-poštom.',
   },
 };

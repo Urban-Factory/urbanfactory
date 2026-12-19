@@ -112,8 +112,8 @@ const en = {
   'country.russia': 'Russia',
   'country.brazil': 'Brazil',
 
-  'home.cta.title': 'Have a city, a street or a river to work on?',
-  'home.cta.text': 'Email is the best way to get in touch.',
+  'home.cta.title': 'Want to check your project?',
+  'home.cta.text': 'Tell us about it — we\'ll show how we can help. The first consultation is free.',
   'cta.write': 'Get in touch',
   'cta.other': 'All contacts',
 
@@ -308,8 +308,8 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'country.russia': 'Rusija',
     'country.brazil': 'Brazil',
 
-    'home.cta.title': 'Imate grad, ulicu ili rijeku na kojoj treba raditi?',
-    'home.cta.text': 'Najbolje je javiti se e-poštom.',
+    'home.cta.title': 'Želite provjeriti svoj projekt?',
+    'home.cta.text': 'Opišite nam ga — pokazat ćemo kako vam možemo pomoći. Prve konzultacije su besplatne.',
     'cta.write': 'Javite se',
     'cta.other': 'Svi kontakti',
 
@@ -499,8 +499,8 @@ export const ui: Record<Lang, Partial<Record<UIKey, string>>> = {
     'country.russia': 'Россия',
     'country.brazil': 'Бразилия',
 
-    'home.cta.title': 'Есть город, улица или река, с которой нужно поработать?',
-    'home.cta.text': 'Лучше всего написать на почту.',
+    'home.cta.title': 'Хотите проверить свой проект?',
+    'home.cta.text': 'Расскажите о нём — мы покажем, чем можем помочь. Первая консультация бесплатно.',
     'cta.write': 'Связаться',
     'cta.other': 'Все контакты',
 

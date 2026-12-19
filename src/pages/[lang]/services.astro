@@ -106,7 +106,18 @@ const style = {
               <span class:list={['mt-6 block font-display text-lg font-bold', style[cat].text]}>{style[cat].n}</span>
               <h2 id={`${cat}-title`} class="mt-2 text-h2">{t(`cat.${cat}`)}</h2>
               <p class="mt-4 font-semibold">{t(`cat.${cat}.for`)}</p>
-              <p class="mt-6 text-lead text-ink/85">{block.intro}</p>
+              {'intro' in block ? (
+                <p class="mt-6 text-lead text-ink/85">{block.intro}</p>
+              ) : (
+                <>
+                  <h3 class="mt-8 font-display text-2xl leading-tight font-bold uppercase md:text-3xl">{block.headline}</h3>
+                  <div class="mt-5 space-y-4 text-ink/85 md:text-lg">
+                    {block.paras.map((p) => (
+                      <p>{p}</p>
+                    ))}
+                  </div>
+                </>
+              )}
               {cat === 'investment' && (
                 <div class="mt-8">
                   <h3 class="eyebrow text-muted">{c.assetTypesTitle}</h3>

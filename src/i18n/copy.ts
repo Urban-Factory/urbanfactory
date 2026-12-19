@@ -7,13 +7,15 @@ import { hr } from './copy.hr.ts';
 import { ru } from './copy.ru.ts';
 
 type Item = { title: string; text: string };
+type Block = { intro: string; formats: string[] };
 
 export interface PageCopy {
   services: {
     title: string;
     lead: string;
     analysis: { eyebrow: string; title: string; intro: string; questions: [string, string, string]; result: string; cta: string; subject: string; mapAlt: string; mapCaption: string };
-    blocks: Record<'planning' | 'investment' | 'engagement', { intro: string; formats: string[] }>;
+    // investment: заголовок об опыте и три абзаца вместо intro (решение Михаила 19.12.2026)
+    blocks: { planning: Block; engagement: Block; investment: { headline: string; paras: string[]; formats: string[] } };
     assetTypesTitle: string;
     assetTypes: string[];
     feature: { title: string; text: string; note: string };
@@ -58,7 +60,7 @@ export const en: PageCopy = {
     blocks: {
       planning: {
         intro:
-          'Urban Factory prepares strategies that a city can afford: from development strategies for small towns to tram, rail and cycling networks for a metropolitan region and a housing programme for displaced families. The work is built around real budgets, real operators and real timelines. That is why projects are prepared from the start to be implementable. Traffic analyses are built with open-source software and AI, so the client receives a model it can check and rerun on its own, without buying licences.',
+          'Urban Factory prepares strategies built to fit real budgets — from development strategies for small towns to tram, rail and cycling networks for a metropolitan region, and housing programmes for cities, developers and non-profits. Every project is checked against real costs, real operators and real timelines, so it is ready for implementation from day one. Traffic analyses are built with open-source tools and AI: the client receives a model to check and rerun on its own.',
         formats: [
           'Urban research: surveys, mobility data, stakeholder interviews',
           'Development strategies at every scale: district, city, agglomeration, region',
@@ -79,8 +81,12 @@ export const en: PageCopy = {
         ],
       },
       investment: {
-        intro:
-          'We read a site or a territory the way a city planner does — planning conditions, access, surroundings — and turn it into numbers you can decide on. Through our network of partners we help with acquisitions and sales of larger assets.',
+        headline: 'Over 20 years where real estate development meets urban planning',
+        paras: [
+          'We assess every site twice. As developers — what it will cost and what it will return. As urban planners — what it will give residents, the neighbourhood and the city in ten years: jobs, comfortable streets, places to live and unwind.',
+          'Our experience covers the full cycle for developers: finding and assembling sites, resettlement, design, permits, commissioning and sales. Then city strategies, transport and spatial planning. Housing, offices, logistics, markets, shopping and business centres.',
+          'Today every property passes both tests — investment and urban. Together with our partners we take a project from site selection to permits and sale.',
+        ],
         formats: [
           'Site and asset analysis: spatial plans, location information (lokacijska informacija), accessibility',
           'Planning of sites and assets: industrial, tourism and port areas; internal layout',
@@ -171,12 +177,12 @@ export const en: PageCopy = {
     ],
     principles: [
       {
-        title: 'The city is the people',
-        text: 'Every project starts and ends with the people who live in the place. Their knowledge is the main source.',
+        title: 'Feasible by design',
+        text: 'Every concept comes with its economics: costs, revenues, operators and who pays. For Rostov-on-Don, Urban Factory proposed developing the existing tram network as the backbone of the city\'s rapid transit.',
       },
       {
-        title: 'Feasible by design',
-        text: 'Solutions that fit the real budget and the real operator. For Rostov-on-Don, Urban Factory proposed developing the existing tram network instead of a metro the city could not afford.',
+        title: 'The city is the people',
+        text: 'Every project starts and ends with the people who live in the place. Their knowledge is the main source.',
       },
       {
         title: 'Translators between worlds',
@@ -329,7 +335,7 @@ export const en: PageCopy = {
   },
   contact: {
     title: 'Contact',
-    lead: 'Write about your city, street, river or project. Email is the best way to get in touch.',
+    lead: 'Tell us about your project, site or city. The first consultation is free; email is the fastest way to reach us.',
   },
 };
 
