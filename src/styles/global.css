@@ -41,6 +41,7 @@
 
 @layer base {
   html {
+    color-scheme: light;
     color: var(--color-ink);
     background: var(--color-paper);
     font-family: var(--font-sans);

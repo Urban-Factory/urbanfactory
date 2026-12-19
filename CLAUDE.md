@@ -37,6 +37,7 @@
 - Порядок цветов в наборах направлений: красный → синий → пшеничный. Логотипы в `src/assets/brand` не менять. Обложки и фото не перекрашивать.
 - Фокус: обводка 3px `blue-text`; на `bg-ink` — paper, на `bg-red` и `bg-wheat` — ink. У карточек проектов обводку рисует карточка (ссылка растянута на всю карточку).
 - Шрифты: Roboto Condensed (заголовки) + Inter (текст), self-hosted.
+- Только светлая тема (решение 19.12.2026). Тёмная тема снята; сохранённое решение — M:\projects\_site_knowledge_base\04_resheniya\dark_theme_urbanfactory\. meta color-scheme = light.
 
 ## Медиа (техника)
 - Видео показывается в версии на языке ролика (`lang` / `originalLang`), кроме отмеченных `youtubeAllLangs` / `allLangs`.
