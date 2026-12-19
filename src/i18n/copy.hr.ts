@@ -149,13 +149,13 @@ export const hr: PageCopy = {
       },
       {
         year: '2020',
-        title: 'Zagreb',
+        title: 'Rad iz Zagreba',
         text: 'Stručna platforma Rostov 300 bila je posljednji veliki projekt agencije u Rostovu na Donu. Iste je godine agencija preselila sjedište u Zagreb.',
       },
       {
         year: 'Danas',
-        title: 'Rad iz Zagreba',
-        text: 'Urban Factory by MAVEK design iz Zagreba radi na urbanim strategijama, mobilnosti i javnom prostoru s partnerima diljem Europe i šire.',
+        title: 'Hrvatska i Europa',
+        text: 'Urban Factory by MAVEK design radi u Hrvatskoj i regiji na prostornom planiranju, mobilnosti, investicijama i javnom prostoru, s partnerima diljem Europe.',
       },
     ],
     approach: [

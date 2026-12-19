@@ -192,13 +192,13 @@ export const en: PageCopy = {
       },
       {
         year: '2020',
-        title: 'Zagreb',
+        title: 'Working from Zagreb',
         text: 'The Rostov 300 expert platform was the agency’s last major project in Rostov-on-Don. In the same year it moved its headquarters to Zagreb, Croatia.',
       },
       {
         year: 'Today',
-        title: 'Working from Zagreb',
-        text: 'Urban Factory by MAVEK design works from Zagreb on urban strategy, mobility and public space with partners across Europe and beyond.',
+        title: 'Croatia and Europe',
+        text: 'Urban Factory by MAVEK design works in Croatia and the region on spatial planning, mobility, investment and public space, with partners across Europe.',
       },
     ],
     approach: [
