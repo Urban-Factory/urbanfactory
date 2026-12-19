@@ -48,7 +48,7 @@ const availableDocs = docs.filter((d) => d.file !== undefined);
           ))
         }
       </div>
-      <div class="flex flex-wrap gap-2" role="group" aria-label={t('projects.filter.sector')}>
+      <div id="public-sector" class="flex scroll-mt-24 flex-wrap gap-2" role="group" aria-label={t('projects.filter.sector')}>
         <button type="button" data-cat={publicSector} aria-pressed="false" class="filter-btn">{t('projects.filter.public')}</button>
       </div>
     </div>
